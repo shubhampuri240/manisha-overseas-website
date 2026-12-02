@@ -1,0 +1,43 @@
+/* Manisha Overseas — Licensed external-fashion inspiration. Separate from genuine catalogue. */
+.mi-inspiration{background:#f4f0e8;color:#172f3d;padding:clamp(58px,7vw,110px) clamp(20px,5vw,76px);overflow:hidden}
+.mi-inspiration__inner{max-width:1440px;margin:0 auto}
+.mi-inspiration__heading{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:32px}
+.mi-inspiration__heading h2{font-family:'Bodoni Moda','Bodoni MT',Georgia,serif;font-weight:500;letter-spacing:-.04em;font-size:clamp(37px,4.9vw,67px);line-height:1.04;margin:11px 0 10px}
+.mi-inspiration__heading h2 em{color:#9c7b57;font-weight:400}
+.mi-inspiration__eyebrow{font-family:'DM Sans',sans-serif;color:#987752;letter-spacing:.16em;text-transform:uppercase;font-size:10px;font-weight:700}
+.mi-inspiration__heading p{font-family:'DM Sans',sans-serif;color:#66706e;max-width:470px;margin:0;font-size:13px;line-height:1.85}
+.mi-inspiration__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.mi-inspiration__card{margin:0;min-width:0}
+.mi-inspiration__image{position:relative;display:block;overflow:hidden;background:#e7e3d9;aspect-ratio:3/4}
+.mi-inspiration__image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;filter:none!important;image-rendering:auto!important;transition:transform .75s cubic-bezier(.19,.75,.28,1)}
+.mi-inspiration__image:hover img{transform:scale(1.03)}
+.mi-inspiration__image:focus-visible{outline:3px solid #957550;outline-offset:4px}
+.mi-inspiration__tag{position:absolute;left:14px;top:14px;background:rgba(249,247,242,.95);color:#394f56;font:700 9px/1.4 'DM Sans',Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;padding:8px 10px}
+.mi-inspiration__card figcaption{padding:15px 0 0;display:flex;align-items:start;justify-content:space-between;gap:12px}
+.mi-inspiration__card h3{font-family:'Bodoni Moda',Georgia,serif;font-size:clamp(21px,2.1vw,30px);font-weight:500;line-height:1.2;letter-spacing:-.025em;margin:0 0 6px;color:#1c3540}
+.mi-inspiration__card p{font-family:'DM Sans',Arial,sans-serif;font-size:11px;color:#647170;line-height:1.7;margin:0}
+.mi-inspiration__card figcaption a{font-family:'DM Sans',Arial,sans-serif;color:#304e5b;font-size:11px;font-weight:600;white-space:nowrap;text-decoration:none;border-bottom:1px solid #7f8d8b;padding:4px 0}
+.mi-inspiration__card figcaption a:hover{color:#977653}
+.mi-inspiration__foot{border-top:1px solid #d7d2c6;margin-top:32px;padding-top:22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.mi-inspiration__note{font:400 11px/1.75 'DM Sans',Arial,sans-serif;color:#6c726e;max-width:700px;margin:0}
+.mi-inspiration__cta{background:#173443;color:#f9f6ec!important;font:700 11px/1.4 'DM Sans',Arial,sans-serif;letter-spacing:.025em;text-decoration:none;padding:14px 18px;white-space:nowrap;display:inline-flex;align-items:center;min-height:46px}
+.mi-inspiration__cta:hover{background:#365566}
+.mi-inspiration__cta:focus-visible{outline:3px solid #9e805e;outline-offset:3px}
+.mi-inspiration-page{background:#f6f2eb;color:#173441;font-family:'DM Sans',Arial,sans-serif}
+.mi-inspiration-page main{min-height:50vh}
+.mi-inspiration-page__hero{background:#0d3040;color:#f8f2e6;padding:clamp(55px,8vw,120px) clamp(20px,6vw,110px)}
+.mi-inspiration-page__hero>div{max-width:1280px;margin:auto}
+.mi-inspiration-page__hero h1{font:500 clamp(52px,7vw,108px)/1 'Bodoni Moda',Georgia,serif;letter-spacing:-.048em;margin:14px 0 23px}
+.mi-inspiration-page__hero h1 em{font-weight:400;color:#e1c9ad}
+.mi-inspiration-page__hero p{max-width:725px;font-size:14px;line-height:1.86;color:#e0e5df}
+.mi-inspiration-page__nav{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:22px clamp(20px,5vw,76px);background:#f8f4ed;font-size:12px}
+.mi-inspiration-page__nav a{text-decoration:none}
+.mi-inspiration-page__nav .brand{font:500 24px 'Bodoni Moda',Georgia,serif;letter-spacing:.09em}
+.mi-inspiration-page__nav .brand span{display:block;font:700 9px 'DM Sans',Arial,sans-serif;letter-spacing:.2em;text-align:center}
+.mi-inspiration-page .mi-inspiration__grid{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}
+.mi-inspiration-page .mi-inspiration__heading h2{font-size:clamp(36px,4.4vw,58px)}
+.mi-inspiration-page__credits{padding:25px clamp(20px,6vw,110px);max-width:1440px;margin:auto;color:#6c736e;font-size:11px;line-height:1.7}
+.mi-inspiration-page__credits a{color:#224456}
+@media(max-width:900px){.mi-inspiration__grid,.mi-inspiration-page .mi-inspiration__grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mi-inspiration__heading{align-items:start;flex-direction:column}.mi-inspiration__heading p{max-width:740px}}
+@media(max-width:600px){.mi-inspiration{padding:56px 5%}.mi-inspiration__grid,.mi-inspiration-page .mi-inspiration__grid{grid-template-columns:1fr;gap:28px}.mi-inspiration__image{aspect-ratio:4/5}.mi-inspiration__foot{align-items:start;flex-direction:column}.mi-inspiration__cta{white-space:normal}.mi-inspiration-page__nav{flex-wrap:wrap}.mi-inspiration__heading h2{font-size:43px}}
+@media(prefers-reduced-motion:reduce){.mi-inspiration__image img{transition:none!important;transform:none!important}}
