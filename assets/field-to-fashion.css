@@ -1,0 +1,269 @@
+/* Manisha Overseas — FIELD → FABRIC → FASHION / Staging cinematic story.
+   Photographic upstream supply chain is illustrative, company assets remain authentic.
+   Scroll-driven editing, CSS botanical time-lapse, no scroll lock or JavaScript framework. */
+.home-page .mo-origin{
+ --origin-navy:#0b2937;--origin-ivory:#f6f1e9;--origin-gold:#ae8e69;
+ background:var(--origin-ivory);color:var(--origin-navy);
+ padding:clamp(74px,8vw,124px) clamp(20px,5.5vw,95px) clamp(70px,7vw,118px);
+ isolation:isolate;
+}
+.home-page .mo-origin__container{max-width:1520px;margin:0 auto}
+.home-page .mo-origin__intro{
+ display:grid;grid-template-columns:minmax(0,1.25fr) minmax(250px,.56fr);
+ gap:clamp(25px,7vw,130px);align-items:end;
+ margin:0 0 clamp(35px,5vw,68px);
+}
+.home-page .mo-origin__eyebrow{
+ font:700 10px/1.6 "DM Sans",Arial,sans-serif;
+ letter-spacing:.17em;text-transform:uppercase;color:#9b7854;
+}
+.home-page .mo-origin__intro h2{
+ font:500 clamp(55px,6.7vw,106px)/.97 "Bodoni Moda","Bodoni MT",Georgia,serif;
+ letter-spacing:-.052em;margin:16px 0 0;color:#122e3d;
+}
+.home-page .mo-origin__intro h2 em{font-weight:400;color:#947353}
+.home-page .mo-origin__intro p{font:400 13px/1.85 "DM Sans",Arial,sans-serif;color:#53656b;margin:0;max-width:350px}
+.home-page .mo-origin__intro-actions{display:flex;gap:12px 22px;align-items:center;flex-wrap:wrap;margin-top:23px}
+.home-page .mo-origin__intro-actions a{
+ font:700 11px/1.4 "DM Sans",Arial,sans-serif;min-height:40px;display:inline-flex;align-items:center;
+ text-decoration:none;color:#1c3d48;border-bottom:1px solid #b59a76;
+}
+.home-page .mo-origin__intro-actions a:hover{color:#906c48}
+.home-page .mo-origin__layout{
+ display:grid;grid-template-columns:minmax(0,1.42fr) minmax(285px,.72fr);
+ gap:clamp(25px,5vw,84px);align-items:start;
+}
+.home-page .mo-origin__screen{
+ position:sticky;top:clamp(80px,10.5vh,126px);
+ height:clamp(415px,70vh,735px);background:#173b43;
+ box-shadow:0 22px 72px rgba(27,42,48,.15);
+ overflow:hidden;isolation:isolate;
+}
+.home-page .mo-origin__scene{
+ position:absolute;inset:0;opacity:0;visibility:hidden;transform:scale(1.055);
+ pointer-events:none;
+ transition:opacity .68s ease,transform 1.4s cubic-bezier(.2,.7,.2,1),visibility .68s;
+}
+.home-page .mo-origin__scene.is-current{
+ opacity:1;visibility:visible;transform:scale(1);z-index:1;
+}
+.home-page .mo-origin__scene:after{
+ content:"";pointer-events:none;position:absolute;inset:25% 0 0;
+ background:linear-gradient(0deg,rgba(4,24,35,.78),rgba(4,24,35,.14) 43%,transparent);
+}
+.home-page .mo-origin__scene img,.home-page .mo-origin__scene video{
+ width:100%;height:100%;display:block;position:absolute;inset:0;
+ object-fit:cover;filter:none!important;image-rendering:auto!important;
+}
+.home-page .mo-origin__scene--seed{background:linear-gradient(170deg,#485542,#131f1d 100%)}
+.home-page .mo-origin__scene--seed img{
+ object-position:center 55%;opacity:.7;
+}
+.home-page .mo-origin__scene--seed .mo-origin__fieldwash{
+ position:absolute;inset:0;z-index:1;pointer-events:none;
+ background:linear-gradient(110deg,rgba(4,18,20,.61) 0%,rgba(15,37,27,.22) 68%,rgba(0,0,0,.19));
+}
+.home-page .mo-origin__botanical{
+ position:absolute;z-index:2;left:50%;top:50%;width:min(68%,460px);height:80%;
+ transform:translate(-50%,-45%);overflow:visible;
+ filter:drop-shadow(0 10px 24px rgba(0,0,0,.16));
+}
+.home-page .mo-origin__plant-stem{
+ stroke:#b7cca6;fill:none;stroke-width:4.6;stroke-linecap:round;
+ stroke-dasharray:320;stroke-dashoffset:320;
+}
+.home-page .mo-origin__plant-branch{
+ fill:none;stroke:#b7cca6;stroke-width:3.3;stroke-linecap:round;
+ stroke-dasharray:135;stroke-dashoffset:135;
+}
+.home-page .mo-origin__leaf{fill:#8baf75;stroke:#d3dfb6;stroke-width:1;transform:scale(.02);transform-box:fill-box;transform-origin:center;opacity:0}
+.home-page .mo-origin__boll{transform:scale(.02);transform-box:fill-box;transform-origin:center;opacity:0}
+.home-page .mo-origin__boll circle{fill:#f4f0df;stroke:#e1d8bd;stroke-width:2}
+.home-page .mo-origin__boll path{fill:#9c815e;stroke:#806647;stroke-width:1}
+.home-page .mo-origin__soil{fill:#31392f;opacity:.55}
+@media(prefers-reduced-motion:no-preference){
+ .home-page .mo-origin__scene--seed.is-current .mo-origin__plant-stem{
+   animation:mo-grow-stem 2.2s .15s cubic-bezier(.15,.75,.25,1) forwards;
+ }
+ .home-page .mo-origin__scene--seed.is-current .mo-origin__plant-branch{
+   animation:mo-grow-branch 1.2s 1.3s ease-out forwards;
+ }
+ .home-page .mo-origin__scene--seed.is-current .mo-origin__leaf{
+   animation:mo-grow-leaf 1.1s 1.3s cubic-bezier(.2,.75,.2,1) forwards;
+ }
+ .home-page .mo-origin__scene--seed.is-current .mo-origin__leaf:nth-of-type(2n){animation-delay:1.7s}
+ .home-page .mo-origin__scene--seed.is-current .mo-origin__boll{
+   animation:mo-grow-boll 1.3s 2.8s cubic-bezier(.15,.85,.2,1) forwards;
+ }
+ .home-page .mo-origin__scene--seed.is-current .mo-origin__boll:nth-of-type(3n){animation-delay:3.2s}
+ .home-page .mo-origin__scene.is-current:not(.mo-origin__scene--seed) img{
+   animation:mo-origin-camera 9s ease-in-out alternate infinite;
+ }
+}
+@keyframes mo-grow-stem{from{stroke-dashoffset:320}to{stroke-dashoffset:0}}
+@keyframes mo-grow-branch{from{stroke-dashoffset:135}to{stroke-dashoffset:0}}
+@keyframes mo-grow-leaf{from{opacity:0;transform:scale(.02)}to{opacity:1;transform:scale(1)}}
+@keyframes mo-grow-boll{from{opacity:0;transform:scale(.02)}to{opacity:1;transform:scale(1)}}
+@keyframes mo-origin-camera{from{transform:scale(1)}to{transform:scale(1.045)}}
+.home-page .mo-origin__scene--yarn{
+ background:radial-gradient(circle at 50% 42%,#f6f1e7,#d5ccbc);color:#2f443f;
+}
+.home-page .mo-origin__scene--yarn .mo-fibre-scene{position:absolute;inset:0;z-index:1}
+.home-page .mo-origin__scene--yarn .mo-fibre-fallback{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.home-page .mo-origin__scene--yarn .mo-fibre-scene canvas{
+ position:absolute;inset:0;width:100%;height:100%;z-index:2;opacity:0;
+}
+.home-page .mo-origin__scene--yarn .mo-fibre-scene.mo-fibre-live canvas{opacity:1}
+.home-page .mo-origin__scene--yarn .mo-fibre-scene.mo-fibre-live .mo-fibre-fallback{opacity:0}
+.home-page .mo-origin__scene--yarn .mo-fibre-state{
+ position:absolute;z-index:3;right:18px;bottom:68px;font:700 9px/1.5 "DM Sans",Arial,sans-serif;
+ letter-spacing:.1em;color:#6d5c48;background:rgba(246,241,234,.82);padding:8px;
+}
+.home-page .mo-origin__scene--yarn:after{display:none}
+.home-page .mo-origin__scene--loom video{
+ opacity:0;transition:opacity .4s ease;
+}
+.home-page .mo-origin__scene--loom.is-playing video{opacity:1}
+.home-page .mo-origin__scene--loom.is-playing img{opacity:0}
+.home-page .mo-origin__scene--cut img{object-position:center}
+.home-page .mo-origin__scene--dress{background:#e6dfd3}
+.home-page .mo-origin__scene--dress img{object-fit:contain;object-position:center}
+.home-page .mo-origin__scene--dress:after{
+ background:linear-gradient(0deg,rgba(14,40,54,.42),transparent 32%);
+}
+.home-page .mo-origin__screen:before{
+ content:"";position:absolute;z-index:4;inset:clamp(16px,2vw,30px);
+ border:1px solid rgba(255,255,255,.22);pointer-events:none;
+}
+.home-page .mo-origin__topline{
+ position:absolute;z-index:5;left:clamp(30px,4vw,62px);top:clamp(29px,3.8vw,55px);
+ font:700 10px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.18em;
+ color:#fff7eb;text-transform:uppercase;text-shadow:0 2px 8px rgba(0,0,0,.3);
+}
+.home-page .mo-origin__screen[data-current="4"] .mo-origin__topline{color:#263e43;text-shadow:none}
+.home-page .mo-origin__screen[data-current="0"] .mo-origin__topline{color:#fff7eb}
+.home-page .mo-origin__bottomline{
+ position:absolute;z-index:5;left:clamp(31px,4vw,65px);right:28px;
+ bottom:clamp(39px,5vw,76px);
+ font:500 clamp(34px,4.3vw,67px)/1 "Bodoni Moda",Georgia,serif;
+ letter-spacing:-.042em;color:#fff7ee;text-shadow:0 2px 18px rgba(0,0,0,.3);
+ max-width:560px;
+}
+.home-page .mo-origin__screen[data-current="4"] .mo-origin__bottomline{
+ color:#1a3a43;text-shadow:none;
+}
+.home-page .mo-origin__progress{
+ position:absolute;z-index:6;bottom:0;left:0;width:100%;height:4px;
+ background:rgba(10,30,40,.18);
+}
+.home-page .mo-origin__progress span{
+ display:block;height:100%;width:11.111%;background:#e0c095;
+ transition:width .48s ease;
+}
+.home-page .mo-origin__chapters{margin:0;padding:0}
+.home-page .mo-origin__chapter{
+ display:flex;flex-direction:column;justify-content:center;align-items:start;
+ min-height:clamp(390px,56vh,570px);padding:50px 0;
+ border-bottom:1px solid rgba(16,45,58,.16);
+ opacity:.56;transform:translateY(8px);
+ transition:opacity .45s ease,transform .55s cubic-bezier(.2,.75,.2,1);
+}
+.home-page .mo-origin__chapter.is-current{opacity:1;transform:none}
+.home-page .mo-origin__chapter .mo-origin__step{
+ font:700 10px/1.5 "DM Sans",Arial,sans-serif;
+ color:#a07d56;letter-spacing:.15em;text-transform:uppercase;
+}
+.home-page .mo-origin__chapter h3{
+ font:500 clamp(36px,4vw,64px)/1.06 "Bodoni Moda",Georgia,serif;
+ letter-spacing:-.046em;color:#163442;margin:17px 0 20px;
+ max-width:465px;text-wrap:balance;
+}
+.home-page .mo-origin__chapter h3 em{font-weight:400;color:#997957}
+.home-page .mo-origin__chapter p{
+ font:400 clamp(12px,1vw,14px)/1.86 "DM Sans",Arial,sans-serif;
+ color:#5d6a6b;max-width:420px;margin:0;
+}
+.home-page .mo-origin__chapter a{
+ display:inline-flex;align-items:center;min-height:40px;
+ font:700 11px/1.4 "DM Sans",Arial,sans-serif;
+ text-decoration:none;color:#1b4653;border-bottom:1px solid #a18b6d;margin-top:17px;
+}
+.home-page .mo-origin__chapter a:hover{color:#aa8054}
+.home-page .mo-origin__caption{
+ font:400 10px/1.7 "DM Sans",Arial,sans-serif;color:#77736d;max-width:1000px;
+ margin:18px 0 0;
+}
+.home-page .mo-origin__convert{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;gap:34px;
+ align-items:center;padding:clamp(36px,5vw,70px);
+ background:#102f3e;color:#f8f1e6;
+ margin-top:clamp(37px,5.5vw,85px);
+}
+.home-page .mo-origin__convert .mo-origin__eyebrow{color:#dcc5a5}
+.home-page .mo-origin__convert h3{
+ font:500 clamp(37px,4.8vw,71px)/1.08 "Bodoni Moda",Georgia,serif;
+ letter-spacing:-.04em;margin:12px 0;
+}
+.home-page .mo-origin__convert h3 em{font-weight:400;color:#e1c9a8}
+.home-page .mo-origin__convert p{
+ color:#d0d9d5;font:400 13px/1.8 "DM Sans",Arial,sans-serif;
+ max-width:660px;margin:0;
+}
+.home-page .mo-origin__quote{
+ display:inline-flex;align-items:center;justify-content:center;
+ min-height:53px;background:#f4eddf;color:#173645;
+ text-decoration:none;padding:16px 23px;
+ font:700 11px/1.5 "DM Sans",Arial,sans-serif;white-space:nowrap;
+ transition:background .2s,transform .2s;
+}
+.home-page .mo-origin__quote:hover{background:#e4c8a3;transform:translateY(-2px)}
+.home-page .mo-origin__quote:focus-visible,.home-page .mo-origin__chapter a:focus-visible,
+.home-page .mo-origin__intro-actions a:focus-visible{outline:3px solid #d6b78b;outline-offset:4px}
+@media(max-width:1050px){
+ .home-page .mo-origin__layout{grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:30px}
+ .home-page .mo-origin__screen{height:clamp(380px,61vh,640px)}
+ .home-page .mo-origin__chapter{min-height:clamp(335px,49vh,520px)}
+}
+@media(max-width:760px){
+ .home-page .mo-origin{padding:63px 5% 77px}
+ .home-page .mo-origin__intro{display:block;margin-bottom:31px}
+ .home-page .mo-origin__intro h2{font-size:clamp(49px,10vw,73px)}
+ .home-page .mo-origin__intro p{margin-top:21px;max-width:590px}
+ .home-page .mo-origin__layout{display:block}
+ .home-page .mo-origin__screen{
+   top:64px;height:min(48svh,450px);min-height:265px;
+   box-shadow:0 9px 30px rgba(24,40,49,.13);
+ }
+ .home-page .mo-origin__chapters{margin-top:0}
+ .home-page .mo-origin__chapter{
+   min-height:40svh;padding:39px 5% 30px;
+ }
+ .home-page .mo-origin__chapter h3{font-size:clamp(35px,7.5vw,52px);margin:13px 0}
+ .home-page .mo-origin__chapter p{font-size:12px}
+ .home-page .mo-origin__topline{top:24px;left:25px;font-size:8px}
+ .home-page .mo-origin__bottomline{font-size:clamp(33px,8.1vw,51px);left:27px;bottom:38px}
+ .home-page .mo-origin__convert{display:block;padding:35px 27px}
+ .home-page .mo-origin__quote{margin-top:23px}
+}
+@media(max-width:410px){
+ .home-page .mo-origin{padding-inline:4%}
+ .home-page .mo-origin__intro h2{font-size:47px}
+ .home-page .mo-origin__screen{height:42svh;min-height:235px}
+ .home-page .mo-origin__chapter{min-height:38svh}
+ .home-page .mo-origin__chapter h3{font-size:34px}
+ .home-page .mo-origin__bottomline{font-size:34px}
+ .home-page .mo-origin__convert h3{font-size:43px}
+ .home-page .mo-origin__quote{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){
+ .home-page .mo-origin__scene,.home-page .mo-origin__chapter,
+ .home-page .mo-origin__progress span,.home-page .mo-origin__quote{
+   transition:none!important;transform:none!important;
+ }
+ .home-page .mo-origin__scene img{animation:none!important;transform:none!important}
+ .home-page .mo-origin__plant-stem,.home-page .mo-origin__plant-branch{stroke-dashoffset:0!important}
+ .home-page .mo-origin__leaf,.home-page .mo-origin__boll{transform:scale(1)!important;opacity:1!important}
+ .home-page .mo-origin__scene--loom video{display:none!important}
+ .home-page .mo-origin__scene--yarn canvas{display:none!important}
+ .home-page .mo-origin__scene--yarn .mo-fibre-fallback{opacity:1!important}
+}
