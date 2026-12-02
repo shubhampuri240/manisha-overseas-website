@@ -16,12 +16,16 @@ Unsplash grants broad, free commercial-use rights to images under its standard l
 | Soft Midi Silhouette | Alexander Mass | https://unsplash.com/photos/woman-in-long-dress-smiles-in-a-sunny-wildflower-field-ARjnL6JLjIs | https://images.unsplash.com/photo-1782786399566-6b629af6cc8c |
 | Open-Back Shapes | Margo Evardson | https://unsplash.com/photos/a-woman-stands-facing-an-old-weathered-blue-door-TDD-kiD7_kw | https://images.unsplash.com/photo-1780383604340-d93782b823ad |
 
+| White Printed Sundress | Sanskrutihomes | https://unsplash.com/photos/woman-in-a-floral-sundress-standing-outdoors-cRpcTf0VfuE | https://images.unsplash.com/photo-1762154057377-cc9d3dd6900c |
+| Sunlit Floral Story | Atelier by Vineeth | https://unsplash.com/photos/a-woman-in-a-floral-dress-stands-in-sunlight-o0Yy0gStZ5E | https://images.unsplash.com/photo-1772214396291-b8e2901b2c2c |
+| Garden Print Mood | Elist Nguyen | https://unsplash.com/photos/woman-in-floral-dress-with-flowers-outdoors-puafCbOhufg | https://images.unsplash.com/photo-1775527667818-3f0629005d21 |
+
 ## Integration
 
-- `design-inspiration.html`: six source-labelled stock reference photographs, each with a link to the photographer/photo source and an email inquiry template framed as a **development discussion**, not an existing product.
-- `index.html`: three inspiration thumbnails after the original **Our Collections** section, with an explicit disclaimer.
+- `design-inspiration.html`: nine source-labelled stock reference photographs, each with a link to the photographer/photo source and an email inquiry template framed as a **development discussion**, not an existing product.
+- `index.html`: five curated inspiration photographs after the original **Our Collections** section, with an explicit disclaimer.
 - `assets/inspiration-lookbook.css`: responsive styling, two-column tablet and one-column mobile fallback, accessible focus styling, no image compression/filtering.
-- These image URLs point to **Unsplash's external image servers**; photographs are not yet mirrored as binary files within the GitHub repository. This is transparent to visitors but introduces a third-party image dependency and can expose visitor IPs to the image host. Images need browser/network verification before production.
+- These image URLs point to **Unsplash's external image servers**; photographs are not yet mirrored as binary files within the GitHub repository. This is transparent to visitors but introduces a third-party image dependency and can expose visitor IPs to the image host. Images need browser/network verification before production. The three new photo pages were verified on Unsplash on 2026-12-01, but their image-server delivery has not been tested in the deployed site.
 
 ## Quality / rights reminder
 
