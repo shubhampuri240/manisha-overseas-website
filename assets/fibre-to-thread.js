@@ -5,6 +5,7 @@
   "use strict";
   const root = document.querySelector(".mo-fibre-scene");
   const canvas = root && root.querySelector("canvas");
+  const filmScene = root && root.closest(".mo-origin__scene--yarn");
   if (!root || !canvas || !canvas.getContext) return;
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const ctx = canvas.getContext("2d", {alpha: true});
@@ -13,7 +14,7 @@
   const status = root.querySelector(".mo-fibre-state");
   const particles = [];
   const TAU = Math.PI * 2;
-  let w = 520, h = 310, frame = 0, started = 0, onScreen = false, finished = false;
+  let w = 520, h = 310, frame = 0, started = 0, onScreen = false, inViewport = false;
   function random(seed) { let n=Math.sin(seed*127.1+19.19)*43758.5453; return n-Math.floor(n); }
   for(let i=0;i<126;i++){
     const angle=random(i+1)*TAU, radius=Math.sqrt(random(i+241));
@@ -128,7 +129,13 @@
     if(!frame)frame=requestAnimationFrame(draw);
   }
   function pause(){if(frame)cancelAnimationFrame(frame);frame=0;started=0;}
-  function setVisibility(visible){onScreen=visible;if(visible)start(true);else pause();}
+  function setVisibility(visible){
+    inViewport=visible;
+    const shouldPlay=visible && (!filmScene || filmScene.classList.contains("is-current"));
+    if(shouldPlay===onScreen)return;
+    onScreen=shouldPlay;
+    if(onScreen)start(true);else pause();
+  }
   resize();
   if(reduced.matches){status.textContent="COTTON → SPUN YARN";return;}
   root.classList.add("mo-fibre-live");
@@ -141,6 +148,11 @@
     io.observe(root);
   } else setVisibility(true);
   document.addEventListener("visibilitychange",()=>document.hidden?pause():start(true));
+  // In the scroll film, the yarn canvas runs only when its chapter is actually active.
+  if(filmScene && "MutationObserver" in window){
+    const sceneObserver=new MutationObserver(()=>setVisibility(inViewport));
+    sceneObserver.observe(filmScene,{attributes:true,attributeFilter:["class"]});
+  }
   if(play)play.addEventListener("click",()=>{started=0;start(true);});
   reduced.addEventListener&&reduced.addEventListener("change",e=>{
     if(e.matches){pause();root.classList.remove("mo-fibre-live");status.textContent="COTTON → SPUN YARN";}
