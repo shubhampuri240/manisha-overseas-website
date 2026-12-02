@@ -23,7 +23,8 @@
     if(video && !video.paused)video.pause();
   }
   function playVideo(){
-    if(!video || reduced.matches || saveData || !onscreen)return;
+    if(!video || reduced.matches || narrow.matches || saveData || !onscreen)return;
+    if(!video.paused)return;
     if(!loaded){
       const src=video.getAttribute("data-src");
       if(!src||!src.startsWith("https://videos.pexels.com/"))return;
@@ -57,7 +58,7 @@
     const rect=root.getBoundingClientRect();
     onscreen=rect.bottom>0 && rect.top<innerHeight;
     if(!onscreen){stopVideo();return;}
-    const focus=innerHeight*(narrow.matches?.72:.55);
+    const focus=innerHeight*(narrow.matches ? .72 : .55);
     let chosen=0,best=Number.POSITIVE_INFINITY;
     chapters.forEach((el,i)=>{
       const box=el.getBoundingClientRect();
