@@ -1,0 +1,180 @@
+/* Manisha Overseas — Editorial cohesion v1 (staging).
+   One visual language: midnight navy, warm paper, subtle brass.
+   Keeps original Schiffli campaign, true catalogue images, and all functional JS untouched. */
+.home-page{
+  --mo-editorial-navy:#102f3f;
+  --mo-editorial-paper:#f7f4ed;
+  --mo-editorial-warm:#f0ebe2;
+  --mo-editorial-brass:#a98d6d;
+  --mo-editorial-ink:#253d46;
+}
+.home-page .mi-inspiration#design-possibilities{
+  padding:clamp(70px,8vw,118px) clamp(22px,5.8vw,102px);
+  background:#eee9df;
+  border-top:1px solid rgba(19,44,55,.12);
+  border-bottom:1px solid rgba(19,44,55,.14);
+}
+.home-page #design-possibilities .mi-inspiration__inner{max-width:1480px}
+.home-page #design-possibilities .mi-inspiration__heading{
+  margin-bottom:clamp(24px,3vw,48px);
+  gap:24px 50px;
+  align-items:end;
+}
+.home-page #design-possibilities .mi-inspiration__eyebrow{
+  font-size:10px;letter-spacing:.19em;color:#8a6e51;
+}
+.home-page #design-possibilities .mi-inspiration__heading h2{
+  font:500 clamp(47px,5vw,78px)/1.04 'Bodoni Moda','Bodoni MT',Georgia,serif;
+  letter-spacing:-.048em;color:#173644;margin:15px 0 0;text-wrap:balance;
+}
+.home-page #design-possibilities .mi-inspiration__heading h2 em{font-weight:400;color:#9b7b56}
+.home-page #design-possibilities .mi-inspiration__heading p{
+  max-width:440px;font-size:13px;line-height:1.85;color:#59676a
+}
+.home-page #design-possibilities .mi-inspiration__grid{
+  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:clamp(14px,1.5vw,23px);align-items:start
+}
+.home-page #design-possibilities .mi-inspiration__card{
+  min-width:0;grid-column:span 2;
+}
+.home-page #design-possibilities .mi-inspiration__card:nth-child(-n+2){
+  grid-column:span 3;
+}
+.home-page #design-possibilities .mi-inspiration__image{
+  display:block;aspect-ratio:auto;height:clamp(275px,28vw,405px);
+  background:#e2dccf;overflow:hidden;
+}
+.home-page #design-possibilities .mi-inspiration__card:nth-child(-n+2) .mi-inspiration__image{
+  height:clamp(360px,34vw,520px)
+}
+.home-page #design-possibilities .mi-inspiration__image img{
+  display:block;width:100%;height:100%;object-fit:cover;object-position:center;
+  filter:none!important;image-rendering:auto!important;
+  transform:scale(1);transition:transform .75s cubic-bezier(.2,.7,.2,1);
+}
+.home-page #design-possibilities .mi-inspiration__image:hover img{transform:scale(1.035)}
+.home-page #design-possibilities .mi-inspiration__tag{
+  top:auto;bottom:14px;left:14px;
+  background:rgba(247,243,235,.96);color:#23404a;
+  letter-spacing:.085em;font-size:9px;padding:9px 11px;
+}
+.home-page #design-possibilities .mi-inspiration__card figcaption{
+  border-top:1px solid #d3ccbf;margin-top:11px;padding-top:13px;
+  align-items:center;
+}
+.home-page #design-possibilities .mi-inspiration__card h3{
+  font:500 clamp(22px,2.1vw,32px)/1.1 'Bodoni Moda',Georgia,serif;
+  letter-spacing:-.028em;color:#173645;margin-bottom:5px
+}
+.home-page #design-possibilities .mi-inspiration__card p{
+  font-size:10px;letter-spacing:.02em;color:#606d6b;
+}
+.home-page #design-possibilities .mi-inspiration__card figcaption>a{
+  font:700 10px/1.3 'DM Sans',Arial,sans-serif;white-space:nowrap;
+  border-color:#b6a38e;color:#34535a;min-height:28px;
+}
+.home-page #design-possibilities .mi-inspiration__foot{
+  margin-top:clamp(24px,3vw,45px);
+  padding-top:24px;border-color:#ccc7bc;
+}
+.home-page #design-possibilities .mi-inspiration__cta{
+  background:var(--mo-editorial-navy);border:1px solid var(--mo-editorial-navy);
+  font-size:10px;letter-spacing:.06em;
+}
+.home-page #design-possibilities .mi-inspiration__cta:hover{
+  background:#285061;border-color:#285061;
+}
+/* Cohesive handoff between the original brand's editorial sections. */
+.home-page .mo-statement,
+.home-page .home-collections,
+.home-page .photo-edit-section{
+  background:var(--mo-editorial-paper);
+}
+.home-page .mo-statement h2,
+.home-page .home-collections .section-intro h2,
+.home-page .photo-edit-heading h2,
+.home-page .manufacturing-copy h2,
+.home-page .schiffli-copy h2,
+.home-page .studio-teaser h2,
+.home-page .home-company-spotlight h2,
+.home-page .last-cta h2{
+  font-family:'Bodoni Moda','Bodoni MT',Georgia,serif;
+  font-weight:500;letter-spacing:-.045em;
+  text-wrap:balance;
+}
+.home-page .mo-statement h2 em,.home-page .photo-edit-heading h2 em{
+  color:#997b59;font-weight:400;
+}
+.home-page .photo-edit-card{
+  box-shadow:none;transition:transform .4s ease;
+}
+.home-page .photo-edit-card:hover{transform:translateY(-3px)}
+.home-page .photo-edit-card img{
+  filter:none!important;image-rendering:auto!important;
+}
+.home-page .photo-edit-card .photo-edit-meta h3{
+  font-family:'Bodoni Moda',Georgia,serif;font-weight:500;
+  letter-spacing:-.02em;
+}
+.home-page .home-collections .collection-tiles img{
+  filter:none!important;image-rendering:auto!important;
+}
+.home-page .home-collections .tile{
+  box-shadow:none;outline-offset:4px;
+}
+.home-page .home-collections .tile:focus-visible,
+.home-page #design-possibilities .mi-inspiration__image:focus-visible{
+  outline:3px solid #ad906c;outline-offset:3px;
+}
+.home-page .home-collections .section-intro p{
+  line-height:1.85;
+}
+.home-page .mo-atelier-feature{background:#102f40}
+.home-page .mo-atelier-label{color:#e0c49e}
+.home-page .mo-atelier-links a{border-color:rgba(242,230,208,.45)}
+.home-page .mo-atelier-links a:hover{color:#e7c89b;border-color:#e7c89b}
+.home-page .studio-teaser{isolation:isolate}
+.home-page .edition-footer{background:#0c2a38}
+.home-page .edition-footer a:hover{color:#eac9a5}
+@media(max-width:1000px){
+  .home-page #design-possibilities .mi-inspiration__grid{gap:15px}
+  .home-page #design-possibilities .mi-inspiration__heading p{max-width:600px}
+  .home-page #design-possibilities .mi-inspiration__card figcaption>a{font-size:10px}
+}
+@media(max-width:720px){
+  .home-page .mi-inspiration#design-possibilities{padding:68px 6% 76px}
+  .home-page #design-possibilities .mi-inspiration__grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px;
+  }
+  .home-page #design-possibilities .mi-inspiration__card,
+  .home-page #design-possibilities .mi-inspiration__card:nth-child(-n+2){grid-column:auto}
+  .home-page #design-possibilities .mi-inspiration__card:first-child{grid-column:1/-1}
+  .home-page #design-possibilities .mi-inspiration__card:first-child .mi-inspiration__image{
+    height:clamp(350px,95vw,580px)
+  }
+  .home-page #design-possibilities .mi-inspiration__image,
+  .home-page #design-possibilities .mi-inspiration__card:nth-child(-n+2) .mi-inspiration__image{
+    height:clamp(215px,57vw,370px)
+  }
+  .home-page #design-possibilities .mi-inspiration__card h3{font-size:clamp(20px,4.3vw,26px)}
+  .home-page #design-possibilities .mi-inspiration__tag{
+    font-size:8px;letter-spacing:.03em;bottom:8px;left:8px;padding:6px 7px
+  }
+  .home-page #design-possibilities .mi-inspiration__card figcaption>a{font-size:9px}
+}
+@media(max-width:430px){
+  .home-page .mi-inspiration#design-possibilities{padding-inline:5%}
+  .home-page #design-possibilities .mi-inspiration__heading h2{font-size:43px}
+  .home-page #design-possibilities .mi-inspiration__grid{gap:22px 10px}
+  .home-page #design-possibilities .mi-inspiration__card figcaption{
+    flex-direction:column;align-items:start;gap:5px
+  }
+  .home-page #design-possibilities .mi-inspiration__card h3{font-size:21px}
+  .home-page #design-possibilities .mi-inspiration__card p{font-size:9px}
+  .home-page #design-possibilities .mi-inspiration__tag{max-width:calc(100% - 16px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .home-page #design-possibilities .mi-inspiration__image img,
+  .home-page .photo-edit-card{transition:none!important;transform:none!important}
+}
