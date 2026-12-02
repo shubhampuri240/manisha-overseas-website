@@ -1,0 +1,172 @@
+/* MANISHA OVERSEAS / FILM JOURNEY V3
+   Original 4-chapter scroll-directed textile film.
+   No scroll-jacking, external JS, forced loading screen, visual filters on catalogue images,
+   fabricated product claims or hidden CTAs. */
+.home-page .mo-film{
+  --film-ink:#102f3e;--film-paper:#f5f1e9;--film-copper:#a68b67;
+  background:var(--film-paper);color:var(--film-ink);padding:clamp(76px,8.5vw,128px) 5.6% clamp(75px,8vw,130px);
+  overflow:clip;position:relative;
+}
+.home-page .mo-film-inner{width:min(1460px,100%);margin:0 auto}
+.home-page .mo-film-intro{
+  display:flex;align-items:end;justify-content:space-between;gap:26px clamp(40px,8vw,150px);
+  margin:0 0 clamp(38px,5vw,75px);
+}
+.home-page .mo-film-overline{
+  color:#907553;font:700 10px/1.6 'DM Sans',Arial,sans-serif;
+  text-transform:uppercase;letter-spacing:.19em;
+}
+.home-page .mo-film-intro h2{
+  color:var(--film-ink);font:500 clamp(50px,6.4vw,104px)/.98 'Bodoni Moda',Georgia,serif;
+  letter-spacing:-.049em;max-width:870px;margin:14px 0 0;text-wrap:balance;
+}
+.home-page .mo-film-intro h2 em{font-weight:400;color:#987a55}
+.home-page .mo-film-intro p{max-width:355px;font:400 13px/1.85 'DM Sans',Arial,sans-serif;color:#53646b;margin:0 0 8px}
+.home-page .mo-film-layout{
+  display:grid;grid-template-columns:minmax(0,1.3fr) minmax(310px,.7fr);
+  gap:clamp(40px,5vw,90px);align-items:start;position:relative;
+}
+.home-page .mo-film-screen{
+  position:sticky;top:clamp(90px,12vh,140px);
+  height:clamp(390px,66vh,720px);
+  overflow:hidden;background:#dcd7cc;color:#f4eee4;
+  border:1px solid rgba(24,47,57,.12);
+  isolation:isolate;box-shadow:0 24px 70px rgba(28,39,43,.11);
+}
+.home-page .mo-film-scene{
+  position:absolute;inset:0;display:block;
+  opacity:0;visibility:hidden;transform:scale(1.07);
+  transition:opacity .85s cubic-bezier(.18,.7,.18,1),transform 1.4s cubic-bezier(.14,.74,.12,1),visibility .85s;
+  pointer-events:none;
+}
+.home-page .mo-film-scene.is-current{opacity:1;visibility:visible;transform:scale(1);z-index:1}
+.home-page .mo-film-scene img,.home-page .mo-film-scene video{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;
+  filter:none!important;image-rendering:auto!important;
+}
+.home-page .mo-film-scene--cotton{background:radial-gradient(circle at 46% 44%,#faf9f5,#ddd9cb)}
+.home-page .mo-film-scene--cotton .mo-film-cotton-underlay{
+  position:absolute;inset:0;width:100%;height:100%;
+  background:linear-gradient(145deg,#faf8ef 10%,#ddd5c8 80%);
+}
+.home-page .mo-film-scene--cotton .mo-fibre-scene{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.home-page .mo-film-scene--cotton .mo-fibre-fallback{position:absolute;inset:0;width:100%;height:100%;z-index:1;object-fit:cover}
+.home-page .mo-film-scene--cotton canvas{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:2;opacity:0}
+.home-page .mo-film-scene--cotton .mo-fibre-live canvas{opacity:1}
+.home-page .mo-film-scene--cotton .mo-fibre-live .mo-fibre-fallback{opacity:0}
+.home-page .mo-film-scene--cotton .mo-fibre-state{
+  position:absolute;right:26px;bottom:76px;z-index:3;
+  font:700 10px/1.5 'DM Sans',Arial,sans-serif;letter-spacing:.15em;color:#5b594f;
+  background:rgba(250,246,238,.8);padding:7px 9px;
+}
+.home-page .mo-film-scene--loom video{object-position:center;opacity:1}
+.home-page .mo-film-scene--loom img{object-fit:cover}
+.home-page .mo-film-scene--loom.is-playing img{opacity:0}
+.home-page .mo-film-scene--factory img{object-position:center}
+.home-page .mo-film-scene--garment{background:#e9e5dd}
+.home-page .mo-film-scene--garment img{object-fit:contain;object-position:center}
+.home-page .mo-film-screen:after{
+  content:'';position:absolute;inset:35% 0 0;z-index:2;pointer-events:none;
+  background:linear-gradient(0deg,rgba(8,31,43,.7),transparent);
+}
+.home-page .mo-film-scene--cotton~.mo-film-screen:after{background:none}
+.home-page .mo-film-frame{
+  position:absolute;inset:clamp(15px,2.4vw,31px);z-index:3;pointer-events:none;
+  border:1px solid rgba(255,255,255,.35);
+}
+.home-page .mo-film-marker{
+  position:absolute;z-index:4;left:clamp(28px,4vw,60px);top:clamp(27px,4vw,55px);
+  font:700 10px/1.5 'DM Sans',Arial,sans-serif;letter-spacing:.19em;
+  color:#f8f2e8;text-transform:uppercase;text-shadow:0 1px 12px rgba(0,0,0,.4)
+}
+.home-page .mo-film-screen[data-current="0"] .mo-film-marker{color:#465a5c;text-shadow:none}
+.home-page .mo-film-film-title{
+  position:absolute;z-index:4;left:clamp(32px,4.5vw,70px);
+  bottom:clamp(42px,5.2vw,75px);right:10%;
+  font:500 clamp(36px,4.7vw,70px)/1 'Bodoni Moda',Georgia,serif;
+  letter-spacing:-.035em;text-shadow:0 2px 20px rgba(0,0,0,.2);
+  transition:opacity .35s ease;
+}
+.home-page .mo-film-screen[data-current="0"] .mo-film-film-title{color:#183f4c;text-shadow:none}
+.home-page .mo-film-progress{position:absolute;z-index:4;bottom:0;left:0;right:0;height:4px;background:rgba(15,43,53,.12)}
+.home-page .mo-film-progress i{display:block;width:25%;height:100%;background:#cfb38d;transition:width .65s ease}
+.home-page .mo-film-chapters{display:block;margin-top:0;padding:0}
+.home-page .mo-film-chapter{
+  min-height:clamp(450px,70vh,720px);
+  display:flex;flex-direction:column;justify-content:center;align-items:start;
+  padding:clamp(40px,5vw,78px) 0;
+  border-bottom:1px solid rgba(26,50,61,.14);
+  opacity:.58;transform:translateY(8px);
+  transition:opacity .5s ease,transform .6s cubic-bezier(.2,.7,.2,1);
+}
+.home-page .mo-film-chapter.is-current{opacity:1;transform:none}
+.home-page .mo-film-step-label{font:700 10px/1.6 'DM Sans',Arial,sans-serif;color:#967953;letter-spacing:.17em;text-transform:uppercase}
+.home-page .mo-film-chapter h3{
+  font:500 clamp(38px,4.1vw,66px)/1.06 'Bodoni Moda',Georgia,serif;letter-spacing:-.043em;
+  color:#123140;margin:19px 0 22px;max-width:480px;
+}
+.home-page .mo-film-chapter h3 em{color:#9d7b55;font-weight:400}
+.home-page .mo-film-chapter p{
+  color:#52626a;font:400 clamp(13px,1.1vw,15px)/1.8 'DM Sans',Arial,sans-serif;max-width:390px;margin:0;
+}
+.home-page .mo-film-chapter a:not(.mo-film-button){display:inline-block;margin-top:21px;padding:7px 0;border-bottom:1px solid #9a8364;font:700 11px/1.5 'DM Sans',Arial,sans-serif;color:#234854}
+.home-page .mo-film-disclosure{
+  color:#77766f;font:400 10px/1.7 'DM Sans',Arial,sans-serif;margin-top:17px;max-width:710px
+}
+.home-page .mo-film-convert{
+  max-width:1460px;margin:clamp(35px,5vw,75px) auto 0;
+  padding:clamp(30px,4vw,60px);
+  background:#102e3c;color:#f7f3ea;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:28px;
+}
+.home-page .mo-film-convert h3{font:500 clamp(35px,4.3vw,68px)/1.08 'Bodoni Moda',Georgia,serif;margin:10px 0 12px;letter-spacing:-.038em}
+.home-page .mo-film-convert h3 em{font-weight:400;color:#dac2a2}
+.home-page .mo-film-convert p{font:400 13px/1.8 'DM Sans',Arial,sans-serif;color:#cbd7d5;margin:0;max-width:670px}
+.home-page .mo-film-convert .mo-film-overline{color:#d7be9b}
+.home-page .mo-film-button{
+  display:inline-flex;align-items:center;justify-content:center;gap:18px;
+  padding:17px 25px;min-height:49px;text-decoration:none;
+  background:#f4eee2;color:#173544;font:700 11px/1.4 'DM Sans',Arial,sans-serif;
+  white-space:nowrap;transition:background .2s,transform .2s;
+}
+.home-page .mo-film-button:hover{background:#e0c69f;transform:translateY(-2px)}
+.home-page .mo-film-button:focus-visible,.home-page .mo-film-chapter a:focus-visible{outline:3px solid #d8b98c;outline-offset:4px}
+@media(max-width:1100px){
+  .home-page .mo-film-layout{grid-template-columns:minmax(0,1.08fr) minmax(270px,.92fr);gap:35px}
+  .home-page .mo-film-chapter{min-height:clamp(390px,60vh,620px)}
+  .home-page .mo-film-screen{height:clamp(375px,57vh,650px)}
+}
+@media(max-width:770px){
+  .home-page .mo-film{padding:70px 5% 75px}
+  .home-page .mo-film-intro{display:block;margin-bottom:34px}
+  .home-page .mo-film-intro h2{font-size:clamp(49px,10vw,74px)}
+  .home-page .mo-film-intro p{margin-top:20px;max-width:570px}
+  .home-page .mo-film-layout{display:block}
+  .home-page .mo-film-screen{
+    top:0;height:min(55svh,500px);min-height:295px;width:100%;
+    box-shadow:0 10px 34px rgba(28,39,43,.1);
+  }
+  .home-page .mo-film-chapters{margin-top:0}
+  .home-page .mo-film-chapter{min-height:46svh;padding:52px 6% 38px}
+  .home-page .mo-film-chapter h3{font-size:clamp(35px,7vw,52px);margin:12px 0}
+  .home-page .mo-film-chapter p{font-size:12px;max-width:500px}
+  .home-page .mo-film-marker{font-size:9px;left:28px;top:28px}
+  .home-page .mo-film-film-title{font-size:clamp(37px,7.4vw,58px);bottom:44px}
+  .home-page .mo-film-convert{grid-template-columns:1fr;gap:23px;margin-top:25px;padding:32px 24px}
+  .home-page .mo-film-button{justify-self:start;white-space:normal}
+}
+@media(max-width:430px){
+  .home-page .mo-film{padding-inline:4%}
+  .home-page .mo-film-screen{height:45svh;min-height:265px}
+  .home-page .mo-film-chapter{min-height:43svh;padding:40px 5% 25px}
+  .home-page .mo-film-chapter h3{font-size:34px}
+  .home-page .mo-film-film-title{font-size:35px;left:26px;bottom:34px}
+  .home-page .mo-film-chapter p{font-size:11.5px}
+  .home-page .mo-film-convert h3{font-size:42px}
+}
+@media(prefers-reduced-motion:reduce){
+  .home-page .mo-film-scene,.home-page .mo-film-chapter,.home-page .mo-film-progress i,
+  .home-page .mo-film-button{transition:none!important;transform:none!important}
+  .home-page .mo-film-scene--cotton canvas{display:none!important}
+  .home-page .mo-film-scene--cotton .mo-fibre-fallback{opacity:1!important}
+}
