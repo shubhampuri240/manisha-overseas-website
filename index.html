@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/edition.css"><link rel="stylesheet" href="assets/company-expansion.css"><link rel="stylesheet" href="assets/photo-edit.css"><link rel="stylesheet" href="assets/pearl-editorial.css"><link rel="stylesheet" href="assets/stage2-premium.css"><link rel="stylesheet" href="assets/heritage-hero.css?v=1"><link rel="stylesheet" href="assets/fibre-to-thread.css?v=2"><link rel="stylesheet" href="assets/inspiration-lookbook.css?v=1"><link rel="stylesheet" href="assets/site-cohesion.css?v=1"><link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/edition.css"><link rel="stylesheet" href="assets/company-expansion.css"><link rel="stylesheet" href="assets/photo-edit.css"><link rel="stylesheet" href="assets/pearl-editorial.css"><link rel="stylesheet" href="assets/stage2-premium.css"><link rel="stylesheet" href="assets/heritage-hero.css?v=1"><link rel="stylesheet" href="assets/inspiration-lookbook.css?v=1"><link rel="stylesheet" href="assets/site-cohesion.css?v=1"><link rel="stylesheet" href="assets/film-journey.css?v=1"><link rel="icon" href="assets/favicon.svg">
 <meta name="theme-color" content="#102b38">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Manisha Overseas | Women's Apparel Manufacturer & Exporter">
@@ -35,72 +35,76 @@
 <div class="hero-index" aria-label="Homepage section links"><a href="#collections">01&nbsp;&nbsp; Collections</a><a href="#manufacturing">02&nbsp;&nbsp; Manufacturing</a><a href="#schiffli">03&nbsp;&nbsp; Schiffli Craft</a><a href="about.html">04&nbsp;&nbsp; Our Story</a></div>
 <div class="hero-caption">NOIDA, INDIA &nbsp;·&nbsp; GLOBAL WHOLESALE PARTNERSHIPS</div>
 </section>
-<!-- Stage 5 / editorial fibre transformation. Real photos unchanged; no external motion libraries. -->
-<section class="mo-fibre-story" id="cotton-to-showroom" aria-labelledby="mo-fibre-title">
-  <div class="mo-fibre-inner">
-    <div class="mo-fibre-main">
-      <div class="mo-fibre-intro">
-        <span class="mo-fibre-overline">The making of a collection / Noida, India</span>
-        <h2 id="mo-fibre-title">From a single fibre<br>to <em>something remarkable.</em></h2>
-        <p>Every collection begins with a material, a sketch and a possibility. Follow a thread from cotton through textile development and into the hands of our apparel team, before the finished pieces reach buyers around the world.</p>
-        <a class="mo-fibre-text-link" href="manufacturing.html">Explore our manufacturing workroom <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="mo-fibre-scene" aria-label="Animated transformation of cotton fibres gathering and twisting into a continuous yarn">
-        <div class="mo-fibre-surface">
-          <span class="mo-fibre-surface-label">01 / Fibre becomes thread</span>
-          <svg class="mo-fibre-fallback" viewBox="0 0 520 350" aria-hidden="true" focusable="false">
-            <rect width="520" height="350" fill="#eae7dc"/>
-            <g fill="#e8e1d2" stroke="#ded1bc" stroke-width="2">
-              <circle cx="95" cy="164" r="40"/><circle cx="137" cy="147" r="47"/>
-              <circle cx="160" cy="190" r="41"/><circle cx="113" cy="205" r="44"/>
-              <ellipse cx="138" cy="179" rx="68" ry="61" fill="#faf7ed"/>
-            </g>
-            <g fill="none" stroke="#ab977c" stroke-linecap="round">
-              <path d="M179 191 C230 176 250 196 288 184 S370 193 464 190" stroke-width="4"/>
-              <path d="M179 188 Q212 199 245 189 T312 189 T380 191 T464 190" stroke-width="1.5"/>
-            </g>
-          </svg>
-          <canvas aria-hidden="true"></canvas>
-        </div>
-        <div class="mo-fibre-scene-foot">
-          <span class="mo-fibre-state" aria-live="off">COTTON → SPUN YARN</span>
-          <button class="mo-fibre-replay" type="button" aria-label="Replay cotton becoming yarn">
-            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M16.2 9.4a6.3 6.3 0 1 1-2-4.3M16.2 2.8v5.7h-5.7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Replay the transformation
-          </button>
+<!-- Manisha / scroll-directed four-scene textile film. Real Manisha images + labelled illustrative stock loom footage. -->
+<section class="mo-film" id="cotton-to-showroom" aria-labelledby="mo-film-title">
+<div class="mo-film-inner">
+  <header class="mo-film-intro">
+    <div><span class="mo-film-overline">Manisha Overseas / The material-to-market story</span>
+    <h2 id="mo-film-title">A thread becomes<br><em>a collection.</em></h2></div>
+    <p>Follow the fibre, the fabric, the makers and the finished dress. A cinematic journey into the craftsmanship behind collections for global buyers.</p>
+  </header>
+  <div class="mo-film-layout">
+    <div class="mo-film-screen" data-current="0" aria-label="Visual story progressing from cotton through weaving and garment manufacturing">
+      <div class="mo-film-scene mo-film-scene--cotton is-current" data-film-visual="0" aria-hidden="true">
+        <div class="mo-film-cotton-underlay"></div><div class="mo-fibre-scene">
+          <svg class="mo-fibre-fallback" viewBox="0 0 520 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <rect width="520" height="350" fill="#eae7dc"/><g fill="#ede6d8" stroke="#d8cbbb" stroke-width="1.5">
+            <circle cx="100" cy="164" r="42"/><circle cx="138" cy="140" r="44"/><circle cx="168" cy="189" r="35"/>
+            <circle cx="116" cy="199" r="46"/><ellipse cx="136" cy="175" rx="65" ry="56" fill="#faf7ef"/></g>
+            <path d="M174 188 C221 177 243 205 277 187 S366 188 464 191" stroke="#a78a67" stroke-width="4" fill="none" stroke-linecap="round"/>
+          </svg><canvas aria-hidden="true"></canvas>
+          <span class="mo-fibre-state" aria-hidden="true">COTTON → SPUN YARN</span>
         </div>
       </div>
+      <div class="mo-film-scene mo-film-scene--loom" data-film-visual="1" aria-hidden="true">
+        <img src="assets/visuals/fabric-worktable.webp" width="1280" height="960" alt="" loading="lazy" decoding="async">
+        <video muted loop playsinline preload="none" data-src="https://videos.pexels.com/video-files/30183337/12942966_1920_1080_30fps.mp4" aria-hidden="true"></video>
+      </div>
+      <div class="mo-film-scene mo-film-scene--factory" data-film-visual="2" aria-hidden="true">
+        <img src="assets/visuals/production-floor-overview.webp" width="1280" height="960" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="mo-film-scene mo-film-scene--garment" data-film-visual="3" aria-hidden="true">
+        <img src="assets/visuals/style-4638-front.webp" width="1185" height="1800" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="mo-film-frame" aria-hidden="true"></div>
+      <span class="mo-film-marker" aria-hidden="true">THE MATERIAL JOURNEY / 01 — 04</span>
+      <span class="mo-film-film-title" aria-hidden="true">Cotton, into yarn.</span>
+      <div class="mo-film-progress" aria-hidden="true"><i></i></div>
     </div>
-    <ol class="mo-fibre-milestones" aria-label="Five steps in the material-to-market story">
-      <li><span>01</span><strong>Cotton fibre</strong><p>A delicate natural starting point.</p></li>
-      <li><span>02</span><strong>Spin &amp; weave</strong><p>Yarn and fabric take shape.</p></li>
-      <li><span>03</span><strong>Colour &amp; cut</strong><p>Materials meet the design brief.</p></li>
-      <li><span>04</span><strong>Cut, stitch, finish</strong><p>Our workroom crafts the garments.</p></li>
-      <li><span>05</span><strong>Across borders</strong><p>Collections prepared for buyers.</p></li>
-    </ol>
-    <div class="mo-fibre-photos">
-      <figure>
-        <div class="mo-fibre-photo mo-fibre-photo--factory">
-          <img src="assets/visuals/production-floor-overview.webp" width="1280" height="960" alt="Original Manisha Overseas photograph of garment operators at sewing stations on the Noida manufacturing floor" loading="lazy" decoding="async">
-        </div>
-        <figcaption><span>Inside the Manisha Overseas workroom</span><span>01 / Production</span></figcaption>
-      </figure>
-      <figure>
-        <div class="mo-fibre-photo mo-fibre-photo--dress">
-          <img src="assets/visuals/style-4638-front.webp" width="1185" height="1800" alt="Original Manisha Overseas floral printed long dress Style 4638, presented as a finished collection look" loading="lazy" decoding="async">
-        </div>
-        <figcaption><span>Ready for the buyer's collection</span><span>02 / Finished style 4638</span></figcaption>
-      </figure>
+    <div class="mo-film-chapters">
+      <article class="mo-film-chapter is-current" data-film-scene="0">
+        <span class="mo-film-step-label">01 / Fibre</span>
+        <h3>Every story starts <em>with a fibre.</em></h3>
+        <p>Watch fine cotton fibres gather and twist into a continuous strand—the beginning of the garment's journey.</p>
+      </article>
+      <article class="mo-film-chapter" data-film-scene="1">
+        <span class="mo-film-step-label">02 / Fabric</span>
+        <h3>Threads become <em>cloth.</em></h3>
+        <p>Moving looms bring woven fabric to life. This real textile footage illustrates an upstream process rather than our own factory.</p>
+        <p class="mo-film-disclosure">Illustrative stock footage. <a href="https://www.pexels.com/video/close-up-of-mechanical-textile-loom-in-action-30183337/" target="_blank" rel="noopener noreferrer">View clip source ↗</a></p>
+      </article>
+      <article class="mo-film-chapter" data-film-scene="2">
+        <span class="mo-film-step-label">03 / Craft</span>
+        <h3>Into our <em>workroom.</em></h3>
+        <p>See an original photograph of our Noida production team at their workstations—the people who turn specifications into garments.</p>
+        <a href="manufacturing.html">Discover our manufacturing ↗</a>
+      </article>
+      <article class="mo-film-chapter" data-film-scene="3">
+        <span class="mo-film-step-label">04 / Finished style</span>
+        <h3>Ready for <em>your collection.</em></h3>
+        <p>Explore original Style 4638, then share your brief and discuss fabrics, sampling, quantity and the next season.</p>
+        <a href="dress-studio.html?style=4638">Examine this dress ↗</a>
+      </article>
     </div>
-    <div class="mo-fibre-ending">
-      <div><span class="mo-fibre-overline">Noida, India → International buyers</span>
-      <h3>Your vision. <em>Our craft.</em></h3>
-      <p>Bring us your product brief, fabric direction or sample reference. We develop garments with the details that make a collection distinct.</p></div>
-      <a class="mo-fibre-quote" href="contact.html">Start a wholesale enquiry ↗</a>
-    </div>
-    <p class="mo-fibre-source">Cotton, yarn and textile stages are an illustrative material journey. The manufacturing-floor and garment images are original Manisha Overseas photography, not depictions of every upstream process being performed at our factory.</p>
   </div>
-</section>
+  <aside class="mo-film-convert" aria-labelledby="mo-film-enquire">
+    <div><span class="mo-film-overline">Direct garment manufacturing / Noida, India</span>
+    <h3 id="mo-film-enquire">Your vision. <em>Our craft.</em></h3>
+    <p>Bring us your reference, material direction, expected quantities and destination market. We can discuss manufacturing feasibility and a quotation.</p></div>
+    <a class="mo-film-button" href="contact.html">Request a wholesale quote <span aria-hidden="true">↗</span></a>
+  </aside>
+  <p class="mo-film-disclosure">Cotton and textile stages are a conceptual material journey. The loom video is third-party stock footage; factory and finished-garment photographs are original Manisha Overseas images. These illustrations do not claim spinning or weaving is performed on-site.</p>
+</div></section>
 <section class="mo-statement"><div class="mo-section-label">01 / OUR PHILOSOPHY</div><h2>Not simply garments.<br><em>Stories made in fabric.</em></h2><p>From the first sketch to the final stitch, we bring cotton, Schiffli, embroidery and contemporary silhouettes together for brands around the world.<br><a href="about.html">Discover our story ↗</a></p></section><section class="proof-strip">
 <div><i>♧</i><span><b>Direct Manufacturer</b><small>Own Manufacturing Unit — No Middleman</small></span></div>
 <div><i>✺</i><span><b>27+ Years of Experience</b><small>In Apparel Manufacturing & Exports</small></span></div>
@@ -162,4 +166,4 @@
 <section class="home-company-spotlight"><div class="home-company-left"><div class="micro">A MANUFACTURING BUSINESS WITH A WIDER REACH</div><h2>From Noida<br><em>to buyer markets.</em></h2><p>Our business history includes market work across Canada, the United States, Brazil, Spain, Hungary, Russia, Mauritius and the UAE.</p><a class="btn-dark" href="global-reach.html">Explore global reach ↗</a></div><div><div class="home-market-pills"><span>CANADA</span><span>UNITED STATES</span><span>BRAZIL</span><span>SPAIN / BARCELONA</span><span>HUNGARY</span><span>RUSSIA</span><span>MAURITIUS</span><span>UAE / DUBAI</span></div><div class="home-company-links"><a href="clients.html"><small>SELECTED RELATIONSHIPS</small><b>Buyer names & market experience ↗</b></a><a href="product-development.html"><small>WORK WITH MANISHA</small><b>Product development process ↗</b></a></div></div></section><section class="last-cta"><div class="micro">LET'S BUILD YOUR NEXT COLLECTION</div><h2>Have a brief in mind?<br><em>Let's make it tangible.</em></h2><a class="btn-cream" href="contact.html">Request a Wholesale Quote →</a></section>
 </main>
 <footer class="edition-footer"><a class="brand" href="index.html">MANISHA<span>OVERSEAS</span></a><p>Women's apparel manufacturing & export · Noida, India</p><div><a href="dress-studio.html">Dress Studio</a><a href="about.html">About Us</a><a href="campaigns.html">Campaigns</a><a href="collections/index.html">Collections</a><a href="design-inspiration.html">Design Inspiration</a><a href="global-reach.html">Global Reach</a><a href="clients.html">Clients & Partners</a><a href="product-development.html">Product Development</a><a href="pages.html">All Pages</a><a href="contact.html">Contact</a></div><small>© <span data-year></span> Manisha Overseas. All rights reserved.</small></footer>
-<script src="assets/site.js"></script><script src="assets/edition.js"></script><script src="assets/photo-edit.js" defer></script><script defer src="assets/pearl-editorial.js"></script><script defer src="assets/stage2-premium.js"></script><script defer src="assets/fibre-to-thread.js?v=2"></script></body></html>
+<script src="assets/site.js"></script><script src="assets/edition.js"></script><script src="assets/photo-edit.js" defer></script><script defer src="assets/pearl-editorial.js"></script><script defer src="assets/stage2-premium.js"></script><script defer src="assets/fibre-to-thread.js?v=2"></script><script defer src="assets/film-journey.js?v=1"></script></body></html>
