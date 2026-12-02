@@ -59,7 +59,8 @@
   font:700 10px/1.5 'DM Sans',Arial,sans-serif;letter-spacing:.15em;color:#5b594f;
   background:rgba(250,246,238,.8);padding:7px 9px;
 }
-.home-page .mo-film-scene--loom video{object-position:center;opacity:1}
+.home-page .mo-film-scene--loom video{object-position:center;opacity:0;transition:opacity .4s ease}
+.home-page .mo-film-scene--loom.is-playing video{opacity:1}
 .home-page .mo-film-scene--loom img{object-fit:cover}
 .home-page .mo-film-scene--loom.is-playing img{opacity:0}
 .home-page .mo-film-scene--factory img{object-position:center}
@@ -69,7 +70,8 @@
   content:'';position:absolute;inset:35% 0 0;z-index:2;pointer-events:none;
   background:linear-gradient(0deg,rgba(8,31,43,.7),transparent);
 }
-.home-page .mo-film-scene--cotton~.mo-film-screen:after{background:none}
+.home-page .mo-film-screen[data-current="0"]:after{background:none}
+.home-page .mo-film-screen[data-current="0"] .mo-film-frame{border-color:rgba(74,83,82,.22)}
 .home-page .mo-film-frame{
   position:absolute;inset:clamp(15px,2.4vw,31px);z-index:3;pointer-events:none;
   border:1px solid rgba(255,255,255,.35);
@@ -143,7 +145,7 @@
   .home-page .mo-film-intro p{margin-top:20px;max-width:570px}
   .home-page .mo-film-layout{display:block}
   .home-page .mo-film-screen{
-    top:0;height:min(55svh,500px);min-height:295px;width:100%;
+    top:68px;height:min(48svh,480px);min-height:270px;width:100%;
     box-shadow:0 10px 34px rgba(28,39,43,.1);
   }
   .home-page .mo-film-chapters{margin-top:0}
@@ -157,7 +159,7 @@
 }
 @media(max-width:430px){
   .home-page .mo-film{padding-inline:4%}
-  .home-page .mo-film-screen{height:45svh;min-height:265px}
+  .home-page .mo-film-screen{height:42svh;min-height:245px}
   .home-page .mo-film-chapter{min-height:43svh;padding:40px 5% 25px}
   .home-page .mo-film-chapter h3{font-size:34px}
   .home-page .mo-film-film-title{font-size:35px;left:26px;bottom:34px}
@@ -169,4 +171,19 @@
   .home-page .mo-film-button{transition:none!important;transform:none!important}
   .home-page .mo-film-scene--cotton canvas{display:none!important}
   .home-page .mo-film-scene--cotton .mo-fibre-fallback{opacity:1!important}
+}
+
+
+/* Filmic camera motion without changing the actual garment or factory pixels. */
+@media(prefers-reduced-motion:no-preference){
+  .home-page .mo-film-scene--factory.is-current img{animation:mo-film-photograph-breathe 12s ease-in-out infinite alternate}
+  .home-page .mo-film-scene--garment.is-current img{animation:mo-film-photograph-breathe 14s ease-in-out infinite alternate}
+}
+@keyframes mo-film-photograph-breathe{
+  from{transform:scale(1)}
+  to{transform:scale(1.045)}
+}
+@media(prefers-reduced-motion:reduce){
+  .home-page .mo-film-scene--factory img,.home-page .mo-film-scene--garment img{animation:none!important;transform:none!important}
+  .home-page .mo-film-scene--loom video{display:none!important}
 }
