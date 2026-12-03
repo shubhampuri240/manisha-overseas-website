@@ -1,0 +1,32 @@
+/* Stage 8: true procedural 3D cotton growth (Three.js geometry).
+   Keep 2D SVG botanical drawing as the default and reduced-motion fallback. */
+.home-page .mo-origin__scene--seed .mo-origin__plant-3d{
+  position:absolute;inset:0;z-index:3;overflow:hidden;
+  opacity:0;pointer-events:none;contain:layout paint;
+  transition:opacity .8s cubic-bezier(.18,.7,.2,1);
+}
+.home-page .mo-origin__scene--seed .mo-origin__plant-3d canvas{
+  position:absolute;inset:0;display:block;
+  width:100%!important;height:100%!important;
+  background:transparent!important;
+  object-fit:fill;filter:none!important;
+}
+.home-page .mo-origin__scene--seed .mo-origin__plant-3d.mo-3d-ready{
+  opacity:1;
+}
+.home-page .mo-origin__scene--seed .mo-origin__plant-3d.mo-3d-ready ~ .mo-origin__botanical{
+  opacity:0;
+}
+.home-page .mo-origin__scene--seed .mo-origin__botanical{
+  transition:opacity .5s ease;
+}
+@media(max-width:760px){
+  .home-page .mo-origin__scene--seed .mo-origin__plant-3d{
+    inset:0;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .home-page .mo-origin__scene--seed .mo-origin__plant-3d{display:none!important;opacity:0!important}
+  .home-page .mo-origin__scene--seed .mo-origin__botanical{opacity:1!important;transition:none!important}
+}
+/* Precise image treatment: hero and original product photography are left untouched. */
