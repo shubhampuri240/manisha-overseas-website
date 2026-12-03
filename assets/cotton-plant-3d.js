@@ -236,7 +236,7 @@
     const parent=shell.closest(".mo-origin");
     if(parent)mutation.observe(parent,{attributes:true,attributeFilter:["class"]});
   }
-  document.addEventListener("visibilitychange",()=>{if(document.hidden)pause();else setVisible(inViewport());});
+  document.addEventListener("visibilitychange",()=>{if(document.hidden){pause();}else if(inViewport() && !reduced.matches){visible=false;setVisible(true);}});
   reduced.addEventListener?.("change",event=>{
     if(event.matches){pause();holder.classList.remove("mo-3d-ready");}
     else if(inViewport()){visible=false;setVisible(true);}
@@ -244,7 +244,7 @@
   if("ResizeObserver" in window) new ResizeObserver(resize).observe(holder);
   else window.addEventListener("resize",resize,{passive:true});
   renderer.domElement.addEventListener("webglcontextlost",event=>{
-    event.preventDefault();alive=false;pause();holder.classList.remove("mo-3d-ready");
+    event.preventDefault();pause();alive=false;holder.classList.remove("mo-3d-ready");
   },{passive:false});
   resize();
   setVisible(inViewport());
