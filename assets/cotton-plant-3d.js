@@ -56,6 +56,17 @@
   const leafGrowth = [];
   const cottonGrowth = [];
   const sharedSphere = new T.SphereGeometry(1, 14, 12);
+  // Cotton bolls are naturally uneven. Fine surface perturbation breaks up the
+  // perfect spheres without extra texture downloads or expensive GPU effects.
+  const cottonTuftGeometry = new T.SphereGeometry(1, 22, 16);
+  const tuftPositions = cottonTuftGeometry.getAttribute("position");
+  for(let k=0; k<tuftPositions.count; k++){
+    const x=tuftPositions.getX(k), y=tuftPositions.getY(k), z=tuftPositions.getZ(k);
+    const ripple=1+.035*Math.sin(x*13+y*9+z*11)+.018*Math.sin(x*25-y*18+z*22);
+    tuftPositions.setXYZ(k,x*ripple,y*ripple,z*ripple);
+  }
+  tuftPositions.needsUpdate = true;
+  cottonTuftGeometry.computeVertexNormals();
   function taperedTube(points, radius, material, sections = 32) {
     const curve = new T.CatmullRomCurve3(points.map(v3));
     const geom = new T.TubeGeometry(curve, sections, radius, 7, false);
@@ -126,7 +137,7 @@
     for(let k=0;k<4;k++){
       const a=k*Math.PI/2+.18;
       const sep=size*.29;
-      const fluff=mesh(sharedSphere,k%2?shellMat:whiteMat,group);
+      const fluff=mesh(cottonTuftGeometry,k%2?shellMat:whiteMat,group);
       fluff.position.set(Math.cos(a)*sep,size*.34,Math.sin(a)*sep);
       fluff.scale.set(size*.48,size*.55,size*.48);
       fluff.rotation.set(.11*Math.sin(a),a,.1*Math.cos(a));
