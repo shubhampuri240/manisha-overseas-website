@@ -1,103 +1,104 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Internal Manisha Overseas AI virtual try-on research preview with original catalogue photographs and local Colab output review.">
-<title>Virtual Try-On | Research Preview — Manisha Overseas</title>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112f3d">
+<meta name="description" content="Choose a Manisha Overseas dress, upload your own full-length photograph and preview an AI virtual try-on once secure generation is enabled.">
+<title>Try the Dress on Your Photo | Manisha Overseas</title>
 <link rel="icon" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/virtual-try-on-stage4.css?v=1">
-<script src="assets/virtual-try-on-stage4.js?v=1" defer></script>
-</head>
-<body class="vton-page">
-<header class="vton-top">
-<a class="vton-mark" href="index.html" aria-label="Manisha Overseas home">MANISHA OVERSEAS<small>CRAFTED IN INDIA</small></a>
-<nav class="vton-links" aria-label="Website links">
-<a href="index.html">Home</a>
-<a href="dress-studio.html">Dress Photo Studio</a>
-<a href="collections/index.html">Collections</a>
-</nav>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/try-on-experience.css?v=1">
+<script src="assets/tryon-config.js?v=1" defer></script>
+<script src="assets/try-on-experience.js?v=1" defer></script>
+</head><body class="mo-vton">
+<a class="mo-vton__skip" href="#mo-vton-main">Skip to try-on</a>
+<header class="mo-vton__nav">
+ <a class="mo-vton__logo" href="index.html">MANISHA <span>OVERSEAS</span></a>
+ <nav aria-label="Website links"><a href="index.html">Home</a><a href="collections/index.html">Collections</a><a href="dress-studio.html">Dress Studio</a><a href="contact.html">Wholesale enquiry ↗</a></nav>
 </header>
-<main class="vton-main">
-<section class="vton-hero" aria-label="Introduction">
-<div>
-<div class="vton-overline">Stage 04 / Internal design research</div>
-<h1>See the dress.<br><em>Imagine the fit.</em></h1>
-<p>Connect our real garment photographs with the AI try-on research workflow. Select a catalogue style, run the free Colab evaluation, and review your resulting image here without uploading it to our website.</p>
-</div>
-<div class="vton-status" role="note">
-<strong>Research preview only</strong>
-<span>Not enabled for commercial customer try-on</span>
-<p>No server photo uploads on this page. AI generation happens separately in Google Colab, not on GitHub Pages.</p>
-</div>
+<main id="mo-vton-main">
+<section class="mo-vton__hero">
+ <div class="mo-vton__hero-inner">
+  <div><span class="mo-vton__eyebrow">THE DIGITAL FITTING ROOM / MANISHA OVERSEAS</span>
+   <h1>Your photo.<br><em>Your favourite dress.</em></h1>
+   <p>No preset model. Choose a dress from our collection, add your own photograph and preview the look on you using AI when secure generation is connected.</p>
+  </div>
+  <aside class="mo-vton__hero-side"><span class="mo-vton__hero-num">01 — 03</span><p>Choose a garment.<br>Upload a photo.<br>See the look on you.</p></aside>
+ </div>
 </section>
-<section class="vton-workspace" aria-label="Catalogue and research image comparison">
-<div class="vton-pane">
-<div class="vton-overline">01 / Select an original look</div>
-<h2>Garment library</h2>
-<p class="vton-note">Seven styles photographed by Manisha Overseas. These are real garment photos, not 3D models or AI renders.</p>
-<div class="vton-choices" role="group" aria-label="Garment style choices">
-<button type="button" class="vton-choice" data-code="4638" data-title="Floral long dress" data-file="style-4638-front.webp" aria-pressed="true"><img src="assets/visuals/style-4638-front.webp" alt="" loading="lazy" width="59" height="75"><div><strong>Style 4638</strong><span>Floral long dress</span></div></button>
-<button type="button" class="vton-choice" data-code="6821" data-title="Printed one-piece" data-file="style-6821-front.webp" aria-pressed="false"><img src="assets/visuals/style-6821-front.webp" alt="" loading="lazy" width="59" height="75"><div><strong>Style 6821</strong><span>Printed one-piece</span></div></button>
-<button type="button" class="vton-choice" data-code="3476" data-title="Printed long dress" data-file="style-3476-front.webp" aria-pressed="false"><img src="assets/visuals/style-3476-front.webp" alt="" loading="lazy" width="59" height="75"><div><strong>Style 3476</strong><span>Printed long dress</span></div></button>
-<button type="button" class="vton-choice" data-code="7284" data-title="Open-back dress" data-file="style-7284-front.webp" aria-pressed="false"><img src="assets/visuals/style-7284-front.webp" alt="" loading="lazy" width="59" height="75"><div><strong>Style 7284</strong><span>Open-back dress</span></div></button>
-<button type="button" class="vton-choice" data-code="1509" data-title="Tiered long dress" data-file="style-1509-front.webp" aria-pressed="false"><img src="assets/visuals/style-1509-front.webp" alt="" loading="lazy" width="59" height="75"><div><strong>Style 1509</strong><span>Tiered long dress</span></div></button>
-<button type="button" class="vton-choice" data-code="2941" data-title="Printed tiered dress" data-file="style-2941-front.webp" aria-pressed="false"><img src="assets/visuals/style-2941-front.webp" alt="" loading="lazy" width="59" height="75"><div><strong>Style 2941</strong><span>Printed tiered dress</span></div></button>
-<button type="button" class="vton-choice" data-code="9152" data-title="Green printed dress" data-file="style-9152-full.webp" aria-pressed="false"><img src="assets/visuals/style-9152-full.webp" alt="" loading="lazy" width="59" height="75"><div><strong>Style 9152</strong><span>Green printed dress</span></div></button>
+<div class="mo-vton__container">
+ <div class="mo-vton__availability" id="mo-vton-availability" role="status">Checking whether live AI generation is available…</div>
+ <div class="mo-vton__workspace">
+  <section class="mo-vton__step mo-vton__step--looks" aria-labelledby="mo-vton-pick-heading">
+   <span class="mo-vton__step-no">01 / SELECT A LOOK</span>
+   <h2 id="mo-vton-pick-heading">Find <em>your dress.</em></h2>
+   <p>Start with an original Manisha Overseas garment photograph. These are product references, not the face or body used in your result.</p>
+   <div class="mo-vton__garments" role="group" aria-label="Select a dress">
+    <button class="mo-vton__garment is-selected" data-style="4638" type="button" aria-pressed="true"><img src="assets/visuals/style-4638-front.webp" alt="Floral printed long dress Style 4638" loading="eager"><span>Style 4638</span></button>
+    <button class="mo-vton__garment" data-style="3476" type="button" aria-pressed="false"><img src="assets/visuals/style-3476-front.webp" alt="Printed long dress Style 3476" loading="lazy"><span>Style 3476</span></button>
+    <button class="mo-vton__garment" data-style="7284" type="button" aria-pressed="false"><img src="assets/visuals/style-7284-front.webp" alt="Open-back long dress Style 7284" loading="lazy"><span>Style 7284</span></button>
+    <button class="mo-vton__garment" data-style="1509" type="button" aria-pressed="false"><img src="assets/visuals/style-1509-front.webp" alt="Tiered long dress Style 1509" loading="lazy"><span>Style 1509</span></button>
+    <button class="mo-vton__garment" data-style="2941" type="button" aria-pressed="false"><img src="assets/visuals/style-2941-front.webp" alt="Printed tiered dress Style 2941" loading="lazy"><span>Style 2941</span></button>
+    <button class="mo-vton__garment" data-style="9152" type="button" aria-pressed="false"><img src="assets/visuals/style-9152-full.webp" alt="Green printed dress Style 9152" loading="lazy"><span>Style 9152</span></button>
+    <button class="mo-vton__garment" data-style="6821" type="button" aria-pressed="false"><img src="assets/visuals/style-6821-front.webp" alt="Printed one-piece Style 6821" loading="lazy"><span>Style 6821</span></button>
+   </div>
+   <div class="mo-vton__selected">
+     <img id="mo-vton-product-image" src="assets/visuals/style-4638-front.webp" alt="Selected Manisha garment Style 4638">
+     <div><span>SELECTED GARMENT</span><strong id="mo-vton-product-name">Floral Long Dress / Style 4638</strong><a id="mo-vton-garment-enquiry" href="contact.html?style=4638">Enquire about this style ↗</a></div>
+   </div>
+  </section>
+  <section class="mo-vton__step mo-vton__step--upload" aria-labelledby="mo-vton-upload-heading">
+   <span class="mo-vton__step-no">02 / YOUR PHOTOGRAPH</span>
+   <h2 id="mo-vton-upload-heading">Make it <em>your look.</em></h2>
+   <p>Upload a clear, well-lit full-body photo. You should be the person in the photo, or have that adult's permission to use it.</p>
+   <label class="mo-vton__drop" id="mo-vton-drop" for="mo-vton-file">
+     <span class="mo-vton__drop-icon" aria-hidden="true">＋</span>
+     <strong>Choose your photograph</strong>
+     <span>JPG, PNG or WebP · Maximum 10 MB</span>
+     <small>Tip: stand facing the camera with your outfit clearly visible.</small>
+     <input type="file" id="mo-vton-file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+   </label>
+   <div class="mo-vton__person" id="mo-vton-person-box" hidden>
+    <img id="mo-vton-person-image" alt="Your locally selected photograph before virtual try-on">
+    <div><strong>Your original photo</strong><span>Visible only in this browser until you choose to generate</span><button type="button" id="mo-vton-remove">Remove photo</button></div>
+   </div>
+   <label class="mo-vton__consent"><input type="checkbox" id="mo-vton-consent"><span>I am 18 or older, and this is my photo or an adult's photo I have permission to edit. I understand that pressing Generate sends the image to an AI service for processing.</span></label>
+   <div class="mo-vton__turnstile" id="mo-vton-turnstile" aria-label="Verification before AI generation"></div>
+   <button type="button" id="mo-vton-generate" class="mo-vton__generate" disabled>Generate my try-on ↗</button>
+   <p id="mo-vton-generate-hint" class="mo-vton__hint">Live generation is not connected yet. Photo selection and garment browsing work without sending your image to a server.</p>
+  </section>
+  <section class="mo-vton__step mo-vton__step--result" aria-labelledby="mo-vton-result-heading">
+   <span class="mo-vton__step-no">03 / YOUR RESULT</span>
+   <h2 id="mo-vton-result-heading">See it <em>on you.</em></h2>
+   <p>A generated image will appear here after AI processing. It is a visual styling preview, not a measurement or fit guarantee.</p>
+   <div id="mo-vton-result-placeholder" class="mo-vton__result-empty">
+    <div class="mo-vton__result-icon" aria-hidden="true">✧</div>
+    <strong>Your look appears here</strong>
+    <p>No stock-model preview. Your own uploaded photo is the starting point.</p>
+   </div>
+   <div id="mo-vton-result-loading" class="mo-vton__loading" hidden>
+     <div class="mo-vton__spinner" aria-hidden="true"></div>
+     <strong>Creating your virtual try-on</strong><p>Keeping your face and pose while applying the garment. Please leave this page open.</p>
+   </div>
+   <img id="mo-vton-result-image" class="mo-vton__result-image" alt="AI generated virtual try-on of your photograph wearing the selected Manisha garment" hidden>
+   <p id="mo-vton-message" class="mo-vton__message" role="status" aria-live="polite"></p>
+   <div class="mo-vton__result-actions">
+    <a id="mo-vton-download" class="mo-vton__download" download="manisha-virtual-tryon.jpg" hidden>Download my image ↓</a>
+    <button id="mo-vton-clear" type="button" hidden>Clear result</button>
+    <a id="mo-vton-result-quote" href="contact.html?style=4638">Discuss making this dress ↗</a>
+   </div>
+  </section>
+ </div>
+ <section class="mo-vton__reassurance">
+  <div><strong>Real garment photographs</strong><span>The dress comes from the Manisha catalogue.</span></div>
+  <div><strong>Your photo is yours</strong><span>We don't store it in your browser's permanent storage. AI upload happens only with your consent and a connected service.</span></div>
+  <div><strong>For inspiration</strong><span>AI-generated previews can change patterns or proportions and cannot predict physical fit.</span></div>
+ </section>
+ <p class="mo-vton__legal">When enabled, the virtual try-on sends a resized version of your chosen photograph and the public garment reference to our selected AI processor (FASHN). Photos are not used for automatic publication or marketing. See <a href="https://docs.fashn.ai/api-overview/data-retention-privacy" target="_blank" rel="noopener noreferrer">processor retention details</a>. You can clear the selected photo or result from this page at any time. Use only adult photos you have permission to edit.</p>
+ <section class="mo-vton__business"><div><span class="mo-vton__eyebrow">A DIGITAL LOOK IS JUST THE BEGINNING</span><h2>Your collection.<br><em>Made with us.</em></h2><p>Discuss fabric, embroidery, manufacturing quantities and development with Manisha Overseas.</p></div><a href="contact.html">Request a wholesale quotation ↗</a></section>
 </div>
-</div>
-<div class="vton-pane">
-<div class="vton-overline">02 / Original garment</div>
-<h2 id="vton-garment-title">Floral long dress</h2>
-<div class="vton-photo-frame">
-<img id="vton-garment" src="assets/visuals/style-4638-front.webp" alt="Manisha Overseas Style 4638 original photograph" width="1185" height="1800" fetchpriority="high">
-</div>
-<div class="vton-photo-caption"><strong id="vton-garment-code">STYLE 4638 / ORIGINAL PHOTOGRAPH</strong><span>Unaltered catalogue reference</span></div>
-</div>
-<div class="vton-pane vton-output-pane">
-<div class="vton-overline">03 / AI research comparison</div>
-<h2>Review your result</h2>
-<div style="display:flex;align-items:center;gap:14px;padding:6px 0 15px">
-<img id="vton-person" src="assets/visuals/style-3476-front.webp" width="57" height="75" style="width:57px;height:75px;object-fit:cover;border-radius:6px" alt="Original Manisha Overseas female-model catalogue photograph, style 3476">
-<div><div id="vton-person-title" style="font-size:11px;font-weight:700;letter-spacing:.08em">REFERENCE MODEL / STYLE 3476</div><p class="vton-note" style="margin:4px 0">Existing catalogue photo for internal AI testing; model-image permissions required</p></div>
-</div>
-<div class="vton-result" aria-label="Locally displayed AI output">
-<div class="vton-result-icon" aria-hidden="true">✧</div>
-<strong>Result appears here</strong>
-<p>Export a generated research result from Colab, then load that image locally to compare it with the original dress.</p>
-<img id="vton-result-image" alt="Locally loaded AI-generated research result, not verified garment fit" hidden>
-</div>
-<label class="vton-load">Load an AI result from your computer
-<input type="file" id="vton-file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" aria-label="Choose a previously generated Colab result image">
-</label>
-<button type="button" class="vton-secondary" id="vton-clear" hidden>Clear local result</button>
-<p class="vton-note">This file stays in your browser during the preview. It is not transmitted or stored by the website. Generated images may alter garment patterns, seams, body shape, or proportions.</p>
-<p id="vton-message" class="vton-msg" role="status" aria-live="polite"></p>
-</div>
-</section>
-<section class="vton-steps" aria-label="Research connection and next steps">
-<div class="vton-info">
-<div class="vton-overline">04 / Free research workflow</div>
-<h2>Run the model in Colab</h2>
-<p>Our previous female-model test worked on the free T4 GPU. The one-click notebook installs the model and performs a new evaluation in a temporary Colab session.</p>
-<p id="vton-colab-hint" class="vton-note">The one-click research notebook currently uses Style 4638 by default.</p>
-<a class="vton-btn" href="https://colab.research.google.com/github/shubhampuri240/manisha-overseas-website/blob/staging/stage4/Manisha_Overseas_One_Click_TryOn_Colab.ipynb" target="_blank" rel="noopener noreferrer">Open free AI research notebook ↗</a>
-<p class="vton-note">Once you save the generated PNG locally, return here and use “Load an AI result” to compare it. This is a link to a separate notebook, not automatic AI generation inside the website.</p>
-</div>
-<div class="vton-info">
-<div class="vton-overline">05 / Website integration status</div>
-<h2>Prepared for a secure backend</h2>
-<p>GitHub Pages hosts the look selection and local result review. A future production backend would securely handle customer uploads and AI inference, after commercial licensing, verified model-photo rights, retention controls, and abuse protection are established.</p>
-<p><strong>Not yet connected:</strong> public inference, live result generation, and customer-photo uploads. We will not impersonate a working online fitting service.</p>
-<a class="vton-btn" href="dress-studio.html">Back to Dress Photo Studio ↗</a>
-</div>
-</section>
-<div class="vton-legal" role="note"><strong>Licensing and privacy hold:</strong> The upstream FASHN VTON base code/weights are Apache-2.0, but its human-parser dependency has a non-commercial research/evaluation restriction. Colab's managed runtimes also do not provide a persistent web-service backend. Images loaded locally here are not sent to the server. Confirm the photographed model's permission for AI edits before wider use. AI preview is not a sizing guarantee.</div>
 </main>
-<footer class="vton-footer"><span>MANISHA OVERSEAS / NOIDA INDIA</span><span>STAGE 04 / INTERNAL RESEARCH PREVIEW · NOT A LIVE CUSTOMER SERVICE</span></footer>
-</body>
-</html>
+<footer class="mo-vton__footer"><span>MANISHA OVERSEAS / NOIDA, INDIA</span><a href="dress-studio.html">Dress Studio</a><a href="collections/index.html">Collections</a><a href="contact.html">Contact</a></footer>
+<noscript><p style="padding:18px">Enable JavaScript to select a photo. You can still <a href="collections/index.html">browse our collections</a>.</p></noscript>
+</body></html>
