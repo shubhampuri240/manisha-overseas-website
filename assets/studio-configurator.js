@@ -58,6 +58,8 @@
       params.set('colour', nameFor('tone', state.tone)); params.set('texture', nameFor('fabric', state.fabric)); params.set('pattern', nameFor('pattern', state.pattern)); params.set('finish', state.trims ? 'Seam and trim details on' : 'Seam and trim details off');
     } else params.set('photograph', state.side === 'back' ? (reference.backLabel || 'Back view') : 'Front view');
     $('#quote-style').href = `contact.html?${params}`;
+    const tryOn = $('#try-on-style');
+    if (tryOn) tryOn.href = 'virtual-try-on.html?style=' + encodeURIComponent(reference.code || '4638');
   }
   function updatePhoto() {
     const reference = selectedReference();
