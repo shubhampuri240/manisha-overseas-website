@@ -52,6 +52,7 @@ let T,renderer,scene,camera,root,raf=0,angle=-.28,pitch=.09,zoom=1,spinning=!mat
 let canSpin=true;
 const geom={}; // reusable unit-shape caches
 const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
+const TAU=Math.PI*2;
 const material=(hex,rough=.87)=>new T.MeshStandardMaterial({color:hex,roughness:rough,metalness:0,side:T.DoubleSide});
 const darkTrim="#D1BA9B";
 function unitSphere(){return geom.sph||(geom.sph=new T.SphereGeometry(1,16,12))}
@@ -231,14 +232,18 @@ function clearRoot(){
  });
  scene.remove(root);
 }
-function show(m){
- selected=m;colour.value=m.color;
+function rebuildModel(m){
  clearRoot();
  root=m.category==="Materials & Process"?prop(m):garment(m);
  scene.add(root);
  const bounds=new T.Box3().setFromObject(root);
  const center=bounds.getCenter(new T.Vector3()),size=bounds.getSize(new T.Vector3());
  root.position.sub(center);root.position.y-=.06;
+ return size;
+}
+function show(m){
+ selected=m;colour.value=m.color;
+ const size=rebuildModel(m);
  const extent=Math.max(size.x,size.y,size.z,1);
  camera.position.set(0,.25,extent*2.15+2);
  camera.lookAt(0,0,0);
@@ -349,8 +354,7 @@ const watcher=()=>{
 categorySelect.addEventListener("change",renderList);search.addEventListener("input",renderList);
 colour.addEventListener("input",()=>{
  if(!initialized)return;
- clearRoot();root=selected.category==="Materials & Process"?prop(selected):garment(selected);scene.add(root);
- root.position.y=-1.5;render();
+ rebuildModel(selected);render();
  status.textContent="Colour is a concept preview; sampling is needed to verify the fabric.";
 });
 $("#concept-auto").addEventListener("click",()=>{
