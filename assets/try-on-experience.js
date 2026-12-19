@@ -142,7 +142,7 @@ async function submit(){
  if(!live||inFlight||!imageURI||!consent.checked||!turnstileToken)return;
  const controller=new AbortController();pollController=controller;
  const selectedStyle=selected;
- setBusy(true);resetResult();
+ resetResult();setBusy(true);
  const token=turnstileToken;
  turnstileToken="";
  try{
