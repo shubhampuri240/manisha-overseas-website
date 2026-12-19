@@ -36,6 +36,8 @@ function resetResult(){
 }
 function stopJob(){
  pollController?.abort();pollController=null;inFlight=false;
+ chooser.disabled=false;consent.disabled=false;
+ document.querySelectorAll(".mo-vton__garment").forEach(el=>el.disabled=false);
  generate.textContent="Generate my try-on ↗";
  resetResult();
 }
