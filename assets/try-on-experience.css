@@ -1,0 +1,93 @@
+/* Manisha Overseas | Virtual Try-On / selected buyer photo only */
+:root{--ink:#153745;--navy:#102d3c;--paper:#f7f2ea;--line:#dad1c4;--gold:#ab8a62;--muted:#68726e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body.mo-vton{margin:0;background:var(--paper);color:var(--ink);font:400 14px/1.7 "DM Sans",Arial,sans-serif}
+a{color:inherit}button,input{font:inherit}button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #a47f53;outline-offset:4px}
+[hidden]{display:none!important}
+.mo-vton__skip{position:absolute;left:-999px;top:9px;padding:10px;background:#fff;z-index:50}.mo-vton__skip:focus{left:9px}
+.mo-vton__nav{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#0c2a38;color:#fcf6eb;padding:20px clamp(22px,6vw,90px)}
+.mo-vton__logo{text-decoration:none;white-space:nowrap;font:500 30px/1 "Bodoni Moda",Georgia,serif;letter-spacing:.12em}
+.mo-vton__logo span{display:block;font:600 9px/1.8 "DM Sans",Arial,sans-serif;text-align:center;letter-spacing:.3em}
+.mo-vton__nav nav{display:flex;align-items:center;flex-wrap:wrap;gap:clamp(10px,3vw,38px)}
+.mo-vton__nav nav a{font-size:11px;font-weight:600;text-decoration:none}.mo-vton__nav nav a:hover{color:#e2c5a0}
+.mo-vton__hero{background:var(--navy);color:#f9f3e8;padding:clamp(67px,8.5vw,130px) 6% clamp(64px,7vw,102px)}
+.mo-vton__hero-inner{width:min(1400px,100%);margin:auto;display:flex;justify-content:space-between;align-items:end;gap:32px}
+.mo-vton__eyebrow{display:block;color:#d5b58c;letter-spacing:.2em;font-size:10px;font-weight:700;text-transform:uppercase}
+.mo-vton__hero h1{font:500 clamp(56px,7vw,112px)/.97 "Bodoni Moda",Georgia,serif;letter-spacing:-.055em;margin:20px 0 26px;text-wrap:balance}
+.mo-vton__hero h1 em,.mo-vton__business h2 em{font-weight:400;color:#dcbf9a}
+.mo-vton__hero p{font-size:13px;line-height:1.8;color:#d4dcda;max-width:620px;margin:0}
+.mo-vton__hero-side{text-align:right;min-width:150px}
+.mo-vton__hero-num{font:500 clamp(45px,5.5vw,80px)/1 "Bodoni Moda",Georgia,serif;color:#dac29f}
+.mo-vton__hero-side p{margin-top:15px;font-size:11px;letter-spacing:.06em}
+.mo-vton__container{max-width:1590px;margin:auto;padding:clamp(21px,4.7vw,75px)}
+.mo-vton__availability{padding:15px 19px;border:1px solid #d3c9b6;background:#efe6d9;color:#5a544b;font-size:12px;line-height:1.6;margin:0 0 23px}
+.mo-vton__availability.is-live{background:#e6f0ea;color:#2c5948;border-color:#b5d1bd}
+.mo-vton__workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.92fr);gap:clamp(17px,2vw,33px);align-items:start}
+.mo-vton__step{background:#fffdf8;border:1px solid #e1dace;padding:clamp(23px,2.2vw,36px);min-width:0;min-height:520px}
+.mo-vton__step-no{font-size:10px;letter-spacing:.2em;color:#967550;font-weight:700}
+.mo-vton__step h2{font:500 clamp(36px,3.5vw,53px)/1.05 "Bodoni Moda",Georgia,serif;letter-spacing:-.045em;margin:14px 0 15px;color:#173645}
+.mo-vton__step h2 em{font-weight:400;color:#977451}
+.mo-vton__step>p{font-size:12px;color:#6d746c;line-height:1.8;margin:0 0 22px}
+.mo-vton__garments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mo-vton__garment{position:relative;display:flex;flex-direction:column;gap:6px;align-items:center;text-align:center;background:#f4f0e8;border:2px solid transparent;padding:5px 5px 8px;color:#193c49;font-weight:700;font-size:10px;min-width:0}
+.mo-vton__garment img{width:100%;height:clamp(103px,10vw,150px);object-fit:contain;display:block;background:#eae5da}
+.mo-vton__garment span{white-space:nowrap}
+.mo-vton__garment:hover{background:#e6dbcc}
+.mo-vton__garment.is-selected{border-color:#a88b69;background:#eee2d3}
+.mo-vton__selected{display:flex;align-items:center;gap:13px;padding:17px 0 0;margin-top:22px;border-top:1px solid var(--line)}
+.mo-vton__selected img{height:95px;width:65px;object-fit:contain;background:#eee8de;flex-shrink:0}
+.mo-vton__selected>div{min-width:0}
+.mo-vton__selected span{display:block;color:#957c5f;font-size:9px;letter-spacing:.12em;font-weight:700}
+.mo-vton__selected strong{display:block;font:500 21px/1.2 "Bodoni Moda",Georgia,serif;margin:6px 0 8px}
+.mo-vton__selected a{display:inline-block;font-size:10px;font-weight:700;text-decoration:none;border-bottom:1px solid #b39b7b;padding-bottom:4px}
+.mo-vton__drop{position:relative;display:flex;min-height:265px;align-items:center;flex-direction:column;justify-content:center;gap:9px;text-align:center;background:#f1ebe0;border:2px dashed #bbab91;cursor:pointer;padding:28px 17px;transition:background .2s,border .2s}
+.mo-vton__drop.is-dragging,.mo-vton__drop:hover{background:#e5dbcb;border-color:#8f7552}
+.mo-vton__drop-icon{font:400 42px/1 "Bodoni Moda",Georgia,serif;color:#927957}
+.mo-vton__drop strong{font:500 26px/1.1 "Bodoni Moda",Georgia,serif}
+.mo-vton__drop span:not(.mo-vton__drop-icon){font-size:11px;color:#5c6c68}
+.mo-vton__drop small{font-size:10px;color:#807c74}
+.mo-vton__drop input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.mo-vton__drop:focus-within{outline:3px solid #a47f53;outline-offset:2px}
+.mo-vton__person{display:flex;align-items:center;gap:13px;background:#ebe8df;margin:16px 0;padding:11px}
+.mo-vton__person img{width:92px;height:125px;object-fit:cover;background:#ddd8cc}
+.mo-vton__person strong{display:block;font-size:12px}
+.mo-vton__person span{display:block;font-size:10px;color:#6e746d;margin:4px 0}
+.mo-vton__person button{display:block;background:transparent;padding:2px 0;border:none;border-bottom:1px solid #8d7a66;color:#274958;font-size:10px}
+.mo-vton__consent{display:flex;gap:11px;align-items:start;font-size:11px;line-height:1.7;color:#586966;cursor:pointer;margin:23px 0 15px}
+.mo-vton__consent input{width:18px;height:18px;flex:none;margin-top:3px;accent-color:#244859}
+.mo-vton__turnstile{min-height:0;margin:7px 0}
+.mo-vton__generate{width:100%;min-height:51px;padding:14px 15px;background:#153b4c;color:white;border:0;font-size:12px;font-weight:700;margin-top:12px}
+.mo-vton__generate:not(:disabled):hover{background:#355d6b}
+.mo-vton__generate:disabled{cursor:not-allowed;opacity:.55}
+.mo-vton__hint{font-size:11px!important;color:#6d7068!important;margin:13px 0 0!important}
+.mo-vton__result-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:360px;background:#f0e8dd;text-align:center;padding:28px}
+.mo-vton__result-icon{font:500 70px/1 "Bodoni Moda",Georgia,serif;color:#ac916d}
+.mo-vton__result-empty strong{font:500 26px/1.2 "Bodoni Moda",Georgia,serif;color:#254450}
+.mo-vton__result-empty p{font-size:11px;line-height:1.8;color:#707971;max-width:220px}
+.mo-vton__loading{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:13px;min-height:360px;text-align:center;padding:22px;background:#efe7dc}
+.mo-vton__loading strong{font:500 27px/1.2 "Bodoni Moda",Georgia,serif}
+.mo-vton__loading p{max-width:250px;font-size:11px}
+.mo-vton__spinner{height:44px;width:44px;border:3px solid #ded2bf;border-top-color:#395e69;border-radius:50%;animation:mo-vton-spin 1s linear infinite}
+@keyframes mo-vton-spin{to{transform:rotate(360deg)}}
+.mo-vton__result-image{width:100%;max-height:650px;object-fit:contain;background:#eee8df;display:block}
+.mo-vton__message{color:#385d65;font-size:11px;line-height:1.65;min-height:14px;margin-top:16px}
+.mo-vton__message.is-error{color:#9a473e}
+.mo-vton__result-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:19px}
+.mo-vton__result-actions a,.mo-vton__result-actions button{font-size:10px;font-weight:700;text-decoration:none;min-height:40px;display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;background:#183946;color:#f8f0e5;border:none}
+.mo-vton__result-actions #mo-vton-clear{background:transparent;color:#294d58;border:1px solid #aeb5af}
+.mo-vton__result-actions #mo-vton-result-quote{background:#eee5d7;color:#244957}
+.mo-vton__reassurance{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ccc5b8;border-bottom:1px solid #ccc5b8;gap:30px;padding:25px 0;margin-top:50px}
+.mo-vton__reassurance strong{display:block;font:500 23px/1.2 "Bodoni Moda",Georgia,serif;margin-bottom:6px}
+.mo-vton__reassurance span{font-size:11px;color:#6c7773;line-height:1.6;display:block}
+.mo-vton__legal{font-size:10px;line-height:1.8;color:#707a75;margin:22px 0 80px;max-width:1040px}
+.mo-vton__business{display:flex;justify-content:space-between;align-items:center;gap:30px;background:#102f3e;color:#f6f0e7;padding:clamp(30px,5vw,72px)}
+.mo-vton__business h2{font:500 clamp(42px,5vw,76px)/1 "Bodoni Moda",Georgia,serif;letter-spacing:-.04em;margin:12px 0 15px}
+.mo-vton__business p{font-size:12px;color:#d3dfdb;max-width:580px}
+.mo-vton__business>a{display:inline-block;background:#f3eadc;color:#203a47;padding:17px 22px;text-decoration:none;font-size:11px;font-weight:700;white-space:nowrap}
+.mo-vton__footer{display:flex;gap:25px;justify-content:space-between;flex-wrap:wrap;background:#0b2a39;color:#f8f3e9;padding:25px 6%;font-size:10px;letter-spacing:.1em}
+.mo-vton__footer a{text-decoration:none}
+@media(max-width:1200px){.mo-vton__workspace{grid-template-columns:1fr 1fr}.mo-vton__step--result{grid-column:1/-1}.mo-vton__result-empty{min-height:220px}}
+@media(max-width:760px){.mo-vton__nav{flex-wrap:wrap;padding:19px 5%}.mo-vton__nav nav{width:100%;justify-content:space-between;gap:10px}.mo-vton__hero-inner{display:block}.mo-vton__hero-side{display:none}.mo-vton__hero{padding:67px 6%}.mo-vton__hero h1{font-size:clamp(51px,10vw,80px)}.mo-vton__workspace{grid-template-columns:1fr}.mo-vton__step--result{grid-column:auto}.mo-vton__step{min-height:0}.mo-vton__garments{grid-template-columns:repeat(4,1fr)}.mo-vton__garment img{height:clamp(100px,20vw,140px)}.mo-vton__reassurance{grid-template-columns:1fr;gap:15px}.mo-vton__business{display:block}.mo-vton__business>a{margin-top:20px}.mo-vton__legal{margin-bottom:45px}}
+@media(max-width:430px){.mo-vton__garments{grid-template-columns:repeat(3,1fr)}.mo-vton__container{padding:20px 4%}.mo-vton__step{padding:19px}.mo-vton__drop{min-height:230px}.mo-vton__business{padding:32px 20px}.mo-vton__business h2{font-size:43px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mo-vton__drop{transition:none}.mo-vton__spinner{animation:none}}
