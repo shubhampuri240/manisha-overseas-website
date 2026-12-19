@@ -1,0 +1,76 @@
+/* Manisha Overseas / The 34-model Digital Atelier */
+:root{--atelier-navy:#0F2E3D;--atelier-ivory:#F6F2EB;--atelier-brass:#AC8B62;--atelier-ink:#243D46;--atelier-muted:#66716D}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}body.concept-library-page{margin:0;background:var(--atelier-ivory);color:var(--atelier-ink);font:400 14px/1.7 "DM Sans",Arial,sans-serif}
+a{color:inherit}button,input,select{font:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bb946c;outline-offset:4px}
+.concept-skip{position:absolute;left:-999px;top:8px;background:white;z-index:50;padding:12px 20px}
+.concept-skip:focus{left:8px}
+.concept-nav{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:18px clamp(22px,5vw,82px);background:#0d2c3c;color:#f8f3e9}
+.concept-nav nav{display:flex;align-items:center;flex-wrap:wrap;gap:clamp(12px,2.4vw,31px);font-size:11px;font-weight:600}
+.concept-nav nav a{text-decoration:none;white-space:nowrap}
+.concept-nav nav a:hover{color:#e2c49e}
+.concept-brand{font:500 clamp(23px,2.3vw,31px)/1 "Bodoni Moda",Georgia,serif;letter-spacing:.11em;text-decoration:none;white-space:nowrap}
+.concept-brand span{display:block;text-align:center;font:600 9px/1.8 "DM Sans",Arial,sans-serif;letter-spacing:.31em}
+.concept-nav__cta{background:#f3ebdf;color:#193847!important;padding:13px 19px}
+.concept-nav__cta:hover{background:#ddc2a0}
+.concept-hero{display:flex;justify-content:space-between;align-items:end;gap:30px;padding:clamp(69px,8vw,118px) clamp(22px,6vw,100px) clamp(54px,6vw,88px);background:var(--atelier-navy);color:#f9f5ed}
+.concept-hero__text{max-width:910px}
+.concept-eyebrow{display:block;color:#c8a581;font-size:10px;letter-spacing:.18em;font-weight:700;line-height:1.5;text-transform:uppercase}
+.concept-hero h1{font:500 clamp(60px,7.4vw,118px)/.95 "Bodoni Moda",Georgia,serif;letter-spacing:-.054em;margin:22px 0 23px}
+.concept-hero h1 em{font-weight:400;color:#dfc3a0}
+.concept-hero p{color:#d6e0de;font-size:13px;line-height:1.85;max-width:570px;margin:0}
+.concept-hero__number{flex-shrink:0;font:500 clamp(70px,8.5vw,140px)/.78 "Bodoni Moda",Georgia,serif;letter-spacing:-.07em;color:#d9c19f;opacity:.87}
+.concept-hero__number span{display:block;font:700 9px/1.5 "DM Sans",Arial,sans-serif;letter-spacing:.25em;text-align:right;margin-top:23px}
+.concept-stage-shell{width:min(1560px,100%);margin:auto;padding:clamp(24px,5vw,76px)}
+.concept-stage{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(270px,.66fr);gap:clamp(25px,4.6vw,84px);align-items:center}
+.concept-stage__visual{height:clamp(470px,62vw,700px);min-width:0;background:#ede9e1;position:relative;overflow:hidden}
+.concept-stage__visual canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+.concept-stage__visual canvas:active{cursor:grabbing}
+.concept-stage__glass{position:absolute;top:22px;left:24px;right:24px;z-index:3;display:flex;justify-content:space-between;gap:15px;color:#465a5b;font-size:9px;letter-spacing:.18em;font-weight:700;pointer-events:none}
+.concept-stage__axis{position:absolute;left:24px;bottom:90px;color:#77807b;font-size:10px;pointer-events:none}
+.concept-stage__controls{position:absolute;bottom:21px;left:19px;display:flex;flex-wrap:wrap;gap:7px;z-index:4}
+.concept-stage__controls button{border:1px solid #c1bcaf;background:rgba(248,245,236,.96);color:#203c47;padding:10px 13px;min-height:39px;font-size:11px;cursor:pointer}
+.concept-stage__controls button:hover{background:#dfccb1;border-color:#c3a98b}
+.concept-stage__description .concept-eyebrow{color:#9f7b53}
+.concept-stage__description h2{font:500 clamp(46px,4.9vw,78px)/1.06 "Bodoni Moda",Georgia,serif;letter-spacing:-.045em;color:#123343;margin:16px 0 22px}
+.concept-stage__description>p{color:#64716b;max-width:425px;font-size:13px;line-height:1.85}
+.concept-colour{margin:30px 0;padding:23px 0;border-top:1px solid #d7d1c5;border-bottom:1px solid #d7d1c5;display:grid;grid-template-columns:1fr auto;gap:8px 14px;align-items:center}
+.concept-colour label{font-size:11px;letter-spacing:.02em;font-weight:700;color:#2d4c57}
+.concept-colour input{width:48px;height:39px;border:0;background:transparent;cursor:pointer}
+.concept-colour span{grid-column:1/-1;font-size:10px;color:#777b73}
+.concept-status{font-size:10px!important;color:#6c726c!important;line-height:1.6;margin:17px 0}
+.concept-primary{display:flex;min-height:52px;align-items:center;justify-content:center;padding:15px 23px;margin-top:20px;background:#153644;color:#f7f2e8;font-size:11px;font-weight:700;text-decoration:none;text-align:center}
+.concept-primary:hover{background:#345969}
+.concept-secondary{display:inline-block;color:#315766;font-size:11px;font-weight:700;margin-top:21px;text-decoration:none;border-bottom:1px solid #9e947f;padding-bottom:4px}
+.concept-index{margin-top:clamp(65px,9vw,135px)}
+.concept-index__heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:27px}
+.concept-index__heading h2{font:500 clamp(45px,5.8vw,83px)/1 "Bodoni Moda",Georgia,serif;letter-spacing:-.045em;margin:13px 0 0}
+.concept-index__heading h2 em{font-weight:400;color:#977650}
+.concept-index__heading p{max-width:280px;color:#60716f;font-size:12px;margin-bottom:4px}
+.concept-index__filters{display:flex;align-items:end;flex-wrap:wrap;gap:12px 20px;border-top:1px solid #d3cbbc;padding:24px 0;margin-bottom:20px}
+.concept-index__filters>div{min-width:210px}
+.concept-index__filters label{display:block;font-size:10px;letter-spacing:.11em;text-transform:uppercase;color:#77716a;font-weight:700;margin-bottom:7px}
+.concept-index__filters input,.concept-index__filters select{background:#fffdf7;border:1px solid #cec9bd;padding:11px 12px;min-height:46px;color:#1f3d4a;width:100%;border-radius:0;font-size:12px}
+.concept-index__search{flex:1}
+#concept-count{margin-left:auto;color:#8a8579;font-size:11px;padding-bottom:11px}
+.concept-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.concept-card{background:#ede9e1;text-align:left;border:1px solid transparent;padding:20px 18px 18px;min-height:112px;display:flex;flex-direction:column;align-items:start;gap:5px;cursor:pointer;color:#193d4a;transition:background .2s ease,transform .2s ease,border .2s ease}
+.concept-card:hover{background:#e1d8c8;transform:translateY(-2px)}
+.concept-card.is-selected{border-color:#bd9b72;background:#e4dbcd}
+.concept-card__swatch{width:23px;height:23px;border-radius:50%;box-shadow:0 0 0 1px #8a81735b,0 0 0 3px #fff6ec;display:block;margin-bottom:10px}
+.concept-card strong{font-family:"Bodoni Moda",Georgia,serif;font-size:clamp(20px,1.8vw,27px);letter-spacing:-.02em;line-height:1.2;font-weight:500}
+.concept-card small{font-size:10px;color:#717b78}
+.concept-business{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:35px;padding:clamp(37px,5vw,75px);background:#102f3e;color:#f6f0e7;margin-top:clamp(70px,9vw,120px)}
+.concept-business h2{font:500 clamp(44px,5.5vw,82px)/1.05 "Bodoni Moda",Georgia,serif;letter-spacing:-.04em;margin:14px 0 15px}
+.concept-business h2 em{font-weight:400;color:#dcc5a8}
+.concept-business p{font-size:12px;color:#d5dfdc;line-height:1.85;max-width:650px;margin:0}
+.concept-business>a{display:inline-block;padding:17px 20px;background:#f4eee3;color:#123541;text-decoration:none;font-size:11px;font-weight:700;white-space:nowrap}
+.concept-business>a:hover{background:#dfc39e}
+.concept-disclosure{padding:22px 0;color:#74786f;font-size:10px;line-height:1.85;max-width:1100px}
+.concept-footer{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:27px clamp(22px,6vw,100px);background:#0d2e3d;color:#f8f2e8;font-size:10px;letter-spacing:.09em}
+.concept-footer a{text-decoration:none}
+@media(max-width:1150px){.concept-list{grid-template-columns:repeat(3,minmax(0,1fr))}.concept-stage{grid-template-columns:1.25fr .75fr;gap:30px}}
+@media(max-width:790px){.concept-nav{align-items:start;flex-wrap:wrap}.concept-nav nav{font-size:10px}.concept-hero{padding:65px 6%;display:block}.concept-hero__number{display:none}.concept-stage-shell{padding:25px 5%}.concept-stage{grid-template-columns:1fr}.concept-stage__visual{height:clamp(420px,77vw,680px)}.concept-stage__description{padding:18px 2%}.concept-index{margin-top:60px}.concept-list{grid-template-columns:repeat(2,minmax(0,1fr))}.concept-business{grid-template-columns:1fr}.concept-index__heading{display:block}.concept-index__heading p{max-width:580px;margin:17px 0 0}}
+@media(max-width:510px){.concept-nav{padding:19px 5%}.concept-nav nav{width:100%;justify-content:space-between;gap:8px;flex-wrap:wrap}.concept-nav__cta{padding:8px 11px}.concept-hero h1{font-size:clamp(49px,12vw,70px)}.concept-stage__visual{height:440px}.concept-stage__glass{font-size:8px;left:14px;right:14px}.concept-stage__glass span:last-child{display:none}.concept-stage__controls{left:10px;right:10px;gap:4px}.concept-stage__controls button{font-size:10px;padding:9px 11px;min-height:36px}.concept-stage__axis{bottom:79px;left:14px}.concept-list{gap:8px}.concept-card{padding:13px;min-height:110px}.concept-card strong{font-size:20px}.concept-index__filters>div{width:100%}.concept-business{padding:35px 23px}.concept-business h2{font-size:49px}}
+@media(prefers-reduced-motion:reduce){.concept-card{transition:none!important;transform:none!important}html{scroll-behavior:auto}}
