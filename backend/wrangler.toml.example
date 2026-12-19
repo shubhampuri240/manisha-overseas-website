@@ -1,0 +1,16 @@
+name = "manisha-overseas-tryon"
+main = "tryon-worker.js"
+compatibility_date = "2026-12-18"
+workers_dev = true
+
+[vars]
+# Exact frontend origins (no path and no trailing slash).
+ALLOWED_ORIGINS = "https://shubhampuri240.github.io,https://raw.githack.com"
+# Publicly accessible staged catalogue image directory. Switch to your official
+# published URL after releasing vetted assets to the production website.
+PUBLIC_GARMENT_BASE_URL = "https://raw.githubusercontent.com/shubhampuri240/manisha-overseas-website/staging/assets/visuals"
+# Hostnames checked against Cloudflare Turnstile's verified token hostname.
+ALLOWED_TURNSTILE_HOSTNAMES = "shubhampuri240.github.io,raw.githack.com"
+
+# NEVER add FASHN_API_KEY, TURNSTILE_SECRET_KEY or STATUS_SIGNING_SECRET here.
+# Install those as Cloudflare Worker secrets only.
