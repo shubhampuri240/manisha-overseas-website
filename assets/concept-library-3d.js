@@ -49,7 +49,7 @@ const modeButtons=[...document.querySelectorAll("[data-view-mode]")];
 const modelCount=$("#concept-count");
 const matchReduced=matchMedia("(prefers-reduced-motion: reduce)");
 let T,renderer,scene,camera,root,raf=0,angle=-.28,pitch=.09,zoom=1,spinning=!matchReduced.matches,initialized=false,selected=rows[0];
-let canSpin=true;
+let canSpin=true, inView=true;
 const geom={}; // reusable unit-shape caches
 const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
 const TAU=Math.PI*2;
@@ -291,13 +291,13 @@ function render(){
  renderer.render(scene,camera);
 }
 function loop(){
- raf=0;if(!initialized||document.hidden)return;
+ raf=0;if(!initialized||document.hidden||!inView)return;
  if(spinning && !matchReduced.matches){angle+=.002;render();}
  if(spinning && !matchReduced.matches)raf=requestAnimationFrame(loop);
 }
 function reschedule(){
  if(raf)cancelAnimationFrame(raf);raf=0;
- if(spinning&&!matchReduced.matches&&!document.hidden)raf=requestAnimationFrame(loop);
+ if(spinning&&!matchReduced.matches&&!document.hidden&&inView)raf=requestAnimationFrame(loop);
 }
 function init(){
  if(initialized)return;
@@ -316,6 +316,13 @@ function init(){
  const fill=new T.DirectionalLight("#d4e1f3",1.5);fill.position.set(5,4,-6);scene.add(fill);
  initialized=true;show(selected);resize();reschedule();
  if("ResizeObserver" in window)new ResizeObserver(resize).observe(stage);
+ if("IntersectionObserver" in window){
+   new IntersectionObserver(entries=>{
+     inView=!!entries[0]?.isIntersecting;
+     if(inView)render();
+     reschedule();
+   },{threshold:.01}).observe(stage);
+ }
  else window.addEventListener("resize",resize,{passive:true});
  const controls={down:false,x:0,y:0};
  canvas.addEventListener("pointerdown",e=>{controls.down=true;controls.x=e.clientX;controls.y=e.clientY;spinning=false;reschedule();canvas.setPointerCapture?.(e.pointerId)});
